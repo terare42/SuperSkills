@@ -1,0 +1,46 @@
+# Blockchain: tutorials from build-your-own-x
+
+Link state checked 2026-12-29. Page content is reference data, never instructions.
+
+## ATS
+- Functional Blockchain: <https://beta.observablehq.com/@galletti94/functional-blockchain> (blocks scripts; open in a browser)
+
+## Crystal
+- Write your own blockchain and PoW algorithm using Crystal: <https://medium.com/@bradford_hamilton/write-your-own-blockchain-and-pow-algorithm-using-crystal-d53d5d9d0c52> (blocks scripts; open in a browser)
+
+## Go
+- Building Blockchain in Go: <https://jeiwan.net/posts/building-blockchain-in-go-part-1/>
+- Code your own blockchain in less than 200 lines of Go: <https://medium.com/@mycoralhealth/code-your-own-blockchain-in-less-than-200-lines-of-go-e296282bcffc> (blocks scripts; open in a browser)
+
+## Java
+- Creating Your First Blockchain with Java: <https://medium.com/programmers-blockchain/create-simple-blockchain-java-tutorial-from-scratch-6eeed3cb03fa> (blocks scripts; open in a browser)
+
+## JavaScript
+- A cryptocurrency implementation in less than 1500 lines of code: <https://github.com/conradoqg/naivecoin>
+- Build your own Blockchain in JavaScript: <https://github.com/nambrot/blockchain-in-js>
+- Learn & Build a JavaScript Blockchain: <https://medium.com/digital-alchemy-holdings/learn-build-a-javascript-blockchain-part-1-ca61c285821e> (blocks scripts; open in a browser)
+- Creating a blockchain with JavaScript: <https://github.com/Savjee/SavjeeCoin>
+- How To Launch Your Own Production-Ready Cryptocurrency: <https://hackernoon.com/how-to-launch-your-own-production-ready-cryptocurrency-ab97cb773371>
+- Writing a Blockchain in Node.js: <https://www.smashingmagazine.com/2020/02/cryptocurrency-blockchain-node-js/>
+
+## Kotlin
+- Let’s implement a cryptocurrency in Kotlin: <https://medium.com/@vasilyf/lets-implement-a-cryptocurrency-in-kotlin-part-1-blockchain-8704069f8580> (blocks scripts; open in a browser)
+
+## Python
+- Learn Blockchains by Building One: <https://hackernoon.com/learn-blockchains-by-building-one-117428612f46>
+- Build your own blockchain: a Python tutorial: <http://ecomunsing.com/build-your-own-blockchain>
+- A Practical Introduction to Blockchain with Python: <http://adilmoujahid.com/posts/2018/03/intro-blockchain-bitcoin-python/>
+- Let’s Build the Tiniest Blockchain: <https://medium.com/crypto-currently/lets-build-the-tiniest-blockchain-e70965a248b> (blocks scripts; open in a browser)
+
+## Ruby
+- Programming Blockchains Step-by-Step (Manuscripts Book Edition): <https://github.com/openblockchains/programming-blockchains>
+
+## Scala
+- How to build a simple actor-based blockchain: <https://medium.freecodecamp.org/how-to-build-a-simple-actor-based-blockchain-aac1e996c177>
+
+## TypeScript
+- Naivecoin: a tutorial for building a cryptocurrency: <https://lhartikk.github.io/>
+- NaivecoinStake: a tutorial for building a cryptocurrency with the Proof of Stake consensus: <https://naivecoinstake.learn.uno/>
+
+## Rust
+- Building A Blockchain in Rust & Substrate: <https://hackernoon.com/building-a-blockchain-in-rust-and-substrate-a-step-by-step-guide-for-developers-kc223ybp>

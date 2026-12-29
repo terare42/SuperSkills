@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SuperSkills: 38 skills for Claude Code</title>
+<meta name="description" content="38 Claude Code skills distilled from the build-your-own-x tutorials: how databases, compilers, kernels and games work inside, and where they break.">
+<meta name="theme-color" content="#1c3fc4">
+<link rel="canonical" href="https://terare42.github.io/SuperSkills/">
+<link rel="alternate" hreflang="en" href="https://terare42.github.io/SuperSkills/"><link rel="alternate" hreflang="tr" href="https://terare42.github.io/SuperSkills/tr/">
+<meta property="og:type" content="website"><meta property="og:title" content="SuperSkills: 38 skills for Claude Code">
+<meta property="og:description" content="38 Claude Code skills distilled from the build-your-own-x tutorials: how databases, compilers, kernels and games work inside, and where they break."><meta property="og:url" content="https://terare42.github.io/SuperSkills/">
+<meta property="og:image" content="https://terare42.github.io/SuperSkills/media/poster-en.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="media/mark.svg" type="image/svg+xml">
+<style>
+:root{--blue:#1c3fc4;--deep:#1731a0;--ink:#0a0d17;--sun:#ffc83d;--pale:#f5f8ff;--soft:#dbe3ff;--line:#5f7ce6}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--blue);color:var(--pale);font:400 1.125rem/1.6 Bahnschrift,"DIN Alternate","Segoe UI",system-ui,sans-serif}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.2em}a:hover{color:var(--sun)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--ink);padding:.5rem 1rem;z-index:2}
+.w{width:min(1160px,100% - 2.5rem);margin-inline:auto}
+header.w{display:flex;align-items:center;gap:1.5rem;padding:1.25rem 0;font-size:1rem}
+header b{margin-right:auto;font-size:1.25rem}
+.hero{background:linear-gradient(#ffffff0d 1px,transparent 1px) 0 0/32px 32px,linear-gradient(90deg,#ffffff0d 1px,transparent 1px) 0 0/32px 32px;padding-bottom:5rem}
+.top{display:grid;grid-template-columns:1fr auto;gap:2rem;align-items:center;padding:3rem 0}
+h1{font-size:clamp(2.4rem,6.4vw,4.75rem);line-height:1.04;letter-spacing:-.02em;margin:0 0 1.25rem;text-wrap:balance}
+h2{font-size:clamp(1.7rem,3.4vw,2.5rem);line-height:1.15;letter-spacing:-.01em;margin:0 0 .75rem;text-wrap:balance}
+p{max-width:62ch;margin:0 0 1rem}.lead{font-size:clamp(1.125rem,2vw,1.35rem);color:var(--soft)}
+.mark{width:clamp(150px,22vw,270px);overflow:visible}
+.s1,.s3{animation:open 1.8s cubic-bezier(.2,.8,.2,1) both}.s1{--d:-34px}.s3{--d:34px}
+@keyframes open{0%,45%{transform:translateY(var(--d))}100%{transform:none}}
+video{display:block;width:100%;aspect-ratio:16/9;background:var(--ink);border:1px solid var(--line);border-radius:6px}
+.under{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;align-items:center;margin-top:1.25rem}
+.btn{background:var(--sun);color:var(--ink);padding:.7rem 1.25rem;border-radius:4px;text-decoration:none;font-weight:600}.btn:hover{background:#fff;color:var(--ink)}
+section{padding:5rem 0}.dark{background:var(--ink)}
+dl{margin:2.5rem 0 0;border-top:1px solid #2b3556}
+dl div{display:grid;grid-template-columns:11rem 1fr 1.35fr;gap:.5rem 2rem;padding:1.35rem 0;border-bottom:1px solid #2b3556}
+dt{font-weight:600;color:var(--sun);font-size:1.25rem}dd{margin:0;color:#b9c3e6}dd+dd{color:var(--pale)}
+.route{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin-top:2rem}
+.route span{padding:.7rem 1.1rem;border-radius:4px;border:1px solid var(--line);background:var(--deep)}
+.route .q{background:var(--pale);color:var(--ink)}.route .r{background:var(--sun);color:var(--ink);font-weight:600;border-color:var(--sun)}
+.groups{margin-top:2.5rem;border-top:1px solid var(--line)}
+.groups>div{display:grid;grid-template-columns:14rem 1fr;gap:.75rem 2rem;padding:1.1rem 0;border-bottom:1px solid var(--line)}
+h3{margin:0;font-size:1.125rem;font-weight:600;line-height:2rem}
+ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
+li a{display:block;padding:.25rem .75rem;background:var(--deep);border:1px solid var(--line);border-radius:3px;text-decoration:none;font-size:1rem}
+li a:hover{background:var(--sun);color:var(--ink);border-color:var(--sun)}
+.cmd{display:flex;align-items:start;gap:1rem;background:#05070e;border:1px solid #2b3556;border-radius:6px;padding:1rem 1.25rem;margin:1.5rem 0 0}
+pre{margin:0;flex:1;overflow-x:auto;font:400 1rem/1.8 "Cascadia Mono",Consolas,ui-monospace,monospace}
+button{font:inherit;font-size:1rem;background:none;color:var(--pale);border:1px solid #5a6896;border-radius:4px;padding:.3rem .9rem;cursor:pointer}button:hover{border-color:var(--sun);color:var(--sun)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;margin-top:4rem}.two h2{font-size:1.5rem}.two p{color:#c6cfee}
+footer{background:var(--ink);border-top:1px solid #2b3556;padding:1.75rem 0;font-size:1rem;color:#b9c3e6}footer p{margin:0;max-width:none}
+@media(max-width:760px){.top{grid-template-columns:1fr;padding:1.5rem 0 2rem}.top .mark{grid-row:1;width:130px}section{padding:3.5rem 0}
+dl div,.groups>div,.two{grid-template-columns:1fr}.cmd{flex-direction:column}pre{width:100%}header.w{gap:1rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="hero">
+<header class="w"><b>SuperSkills</b><a href="https://github.com/terare42/SuperSkills">GitHub</a><a href="tr/" hreflang="tr" lang="tr">Türkçe</a></header>
+<main id="main" class="w">
+<div class="top"><div><h1>Know how it works.<br>Then build it.</h1><p class="lead">SuperSkills gives Claude Code 38 skills about the inside of real software: databases, compilers, operating systems, games, neural networks.</p></div><svg class="mark" viewBox="0 0 200 160" aria-hidden="true"><g class="s3"><path fill="#6d86dc" d="M10 92L100 137V155L10 110Z"/><path fill="#8ea4f0" d="M190 92L100 137V155L190 110Z"/><path fill="#a9bcff" d="M100 47L190 92L100 137L10 92Z"/></g><g class="s2"><path fill="#b9c7f5" d="M10 71L100 116V134L10 89Z"/><path fill="#93a7e6" d="M190 71L100 116V134L190 89Z"/><path fill="#f5f8ff" d="M100 26L190 71L100 116L10 71Z"/></g><g class="s1"><path fill="#d99a12" d="M10 50L100 95V113L10 68Z"/><path fill="#b87d00" d="M190 50L100 95V113L190 68Z"/><path fill="#ffc83d" d="M100 5L190 50L100 95L10 50Z"/></g></svg></div>
+<video id="video" controls playsinline preload="metadata" poster="media/poster-en.jpg" aria-label="SuperSkills introduction video in English, 54 seconds, with captions"><source src="media/superskills-en.mp4" type="video/mp4"></video>
+<div class="under"><a class="btn" href="https://github.com/terare42/SuperSkills">View on GitHub</a><a href="tr/">Watch in Turkish</a></div>
+</main>
+</div>
+<section class="dark"><div class="w"><h2>What a skill holds</h2><p>Every domain skill has the same parts. These lines come from <a href='https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Database/SKILL.md'>Database</a>.</p><dl><div><dt>Core model</dt><dd>The one idea that the rest follows from.</dd><dd>Make the new state durable first, then flip one small pointer to it.</dd></div><div><dt>Build order</dt><dd>Steps, each with something that proves it.</dd><dd>Pager. Prove: insert, exit, reopen, row still there.</dd></div><div><dt>Traps</dt><dd>Found by symptom, with cause and fix.</dd><dd>New file is missing after a crash? Only the file was fsynced. Fsync the parent directory too.</dd></div><div><dt>Invariants</dt><dd>What must stay true after every operation.</dd><dd>Every page has exactly one owner.</dd></div></dl></div></section>
+<section><div class="w"><h2>You do not pick the skill</h2><p>Describe the job as usual. Router looks for the hard part of the request, loads one to three skills and leaves the rest closed.</p>
+<div class="route"><span class="q">the bot replies twice</span>→<span class="r">Router</span>→<span>Bot</span>→<span>the cause and the fix, from its table of traps</span></div></div></section>
+<section style="padding-top:0"><div class="w"><h2>All 38 skills</h2><p>Each name opens the skill on GitHub.</p><div class="groups"><div><h3>Entry</h3><ul><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Router/SKILL.md">Router</a></li><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Craft/SKILL.md">Craft</a></li></ul></div><div><h3>Data and state</h3><ul><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Database/SKILL.md">Database</a></li><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Search-Engine/SKILL.md">Search-Engine</a></li><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Distributed-Systems/SKILL.md">Distributed-Systems</a></li><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Git/SKILL.md">Git</a></li><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Blockchain/SKILL.md">Blockchain</a></li><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/BitTorrent-Client/SKILL.md">BitTorrent-Client</a></li><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Core-Algorithms/SKILL.md">Core-Algorithms</a></li></ul></div><div><h3>Services and network</h3><ul><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Web-Server/SKILL.md">Web-Server</a></li><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Backend-Services/SKILL.md">Backend-Services</a></li><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Network-Stack/SKILL.md">Network-Stack</a></li><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Protocols-Parsers/SKILL.md">Protocols-Parsers</a></li><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Bot/SKILL.md">Bot</a></li></ul></div><div><h3>Web client</h3><ul><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Frontend-Framework/SKILL.md">Frontend-Framework</a></li><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Web-Browser/SKILL.md">Web-Browser</a></li><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Template-Engine/SKILL.md">Template-Engine</a></li></ul></div><div><h3>Languages and tools</h3><ul><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Programming-Language/SKILL.md">Programming-Language</a></li><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Regex-Engine/SKILL.md">Regex-Engine</a></li><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Command-Line-Tool/SKILL.md">Command-Line-Tool</a></li><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Shell/SKILL.md">Shell</a></li><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Text-Editor/SKILL.md">Text-Editor</a></li><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Dev-Tools/SKILL.md">Dev-Tools</a></li></ul></div><div><h3>Systems</h3><ul><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Operating-System/SKILL.md">Operating-System</a></li><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Docker/SKILL.md">Docker</a></li><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Memory-Allocator/SKILL.md">Memory-Allocator</a></li><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Emulator-VM/SKILL.md">Emulator-VM</a></li><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Processor/SKILL.md">Processor</a></li><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Systems-Tools/SKILL.md">Systems-Tools</a></li></ul></div><div><h3>Graphics and simulation</h3><ul><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/3D-Renderer/SKILL.md">3D-Renderer</a></li><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Game/SKILL.md">Game</a></li><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Physics-Engine/SKILL.md">Physics-Engine</a></li><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Voxel-Engine/SKILL.md">Voxel-Engine</a></li><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Augmented-Reality/SKILL.md">Augmented-Reality</a></li></ul></div><div><h3>Machine learning</h3><ul><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/AI-Model/SKILL.md">AI-Model</a></li><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Neural-Network/SKILL.md">Neural-Network</a></li><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Visual-Recognition/SKILL.md">Visual-Recognition</a></li><li><a href="https://github.com/terare42/SuperSkills/blob/main/plugins/SuperSkill/skills/Applied-ML/SKILL.md">Applied-ML</a></li></ul></div></div></div></section>
+<section class="dark"><div class="w"><h2>Install</h2><p>Using SuperSkills needs written permission. Ask by <a href='https://github.com/terare42/SuperSkills/issues/new'>opening an issue</a>. With permission, run these two commands and start a new session.</p>
+<div class="cmd"><pre id="c">claude plugin marketplace add terare42/SuperSkills
+claude plugin install SuperSkill@SuperSkills</pre><button type="button" id="b">Copy</button></div>
+<div class="two"><div><h2>Limits</h2><p>The source list has 383 tutorials. All of them are filed under a skill, but they were sampled, not all read, and their code was not run. In our small tests the strongest model scored the same with and without the skills.</p></div><div><h2>Licence</h2><p>All rights reserved. You may view this work; copying, using or changing it needs written permission. <a href='https://github.com/terare42/SuperSkills/blob/main/LICENSE'>Read the licence</a>.</p></div></div></div></section>
+<footer><div class="w"><p>© 2026 terare42. Source list: <a href='https://github.com/codecrafters-io/build-your-own-x'>build-your-own-x</a>. The tutorials belong to their authors. Voice: <a href='https://elevenlabs.io'>ElevenLabs</a>.</p></div></footer>
+<script>b.onclick=async()=>{await navigator.clipboard.writeText(c.textContent);b.textContent="Copied";setTimeout(()=>b.textContent="Copy",1500)}</script>
+</body>
+</html>

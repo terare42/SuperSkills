@@ -1,0 +1,2362 @@
+{
+ "3D Renderer": [
+  {
+   "lang": "C++",
+   "title": "C++**: _Introduction to Ray Tracing: a Simple Method for Creating 3D Images",
+   "url": "https://www.scratchapixel.com/lessons/3d-basic-rendering/introduction-to-ray-tracing/how-does-it-work",
+   "kind": ""
+  },
+  {
+   "lang": "C++",
+   "title": "C++**: _How OpenGL works: software rendering in 500 lines of code",
+   "url": "https://github.com/ssloy/tinyrenderer/wiki",
+   "kind": ""
+  },
+  {
+   "lang": "C++",
+   "title": "C++**: _Raycasting engine of Wolfenstein 3D",
+   "url": "http://lodev.org/cgtutor/raycasting.html",
+   "kind": ""
+  },
+  {
+   "lang": "C++",
+   "title": "C++**: _Physically Based Rendering:From Theory To Implementation",
+   "url": "https://www.pbr-book.org/",
+   "kind": ""
+  },
+  {
+   "lang": "C++",
+   "title": "C++**: _Ray Tracing in One Weekend",
+   "url": "https://raytracing.github.io/books/RayTracingInOneWeekend.html",
+   "kind": ""
+  },
+  {
+   "lang": "C++",
+   "title": "C++**: _Rasterization: a Practical Implementation",
+   "url": "https://www.scratchapixel.com/lessons/3d-basic-rendering/rasterization-practical-implementation/overview-rasterization-algorithm",
+   "kind": ""
+  },
+  {
+   "lang": "C++",
+   "title": "C++**: _Code-It-Yourself! 3D Graphics Engine Part #1 - Triangles & Projection",
+   "url": "https://www.youtube.com/watch?v=ih20l3pJoeU",
+   "kind": "video"
+  },
+  {
+   "lang": "C# / TypeScript / JavaScript",
+   "title": "C# / TypeScript / JavaScript**: _Learning how to write a 3D soft engine from scratch in C#, TypeScript or JavaScript",
+   "url": "https://www.davrous.com/2013/06/13/tutorial-series-learning-how-to-write-a-3d-soft-engine-from-scratch-in-c-typescript-or-javascript/",
+   "kind": ""
+  },
+  {
+   "lang": "Java / JavaScript",
+   "title": "Java / JavaScript**: _Build your own 3D renderer",
+   "url": "https://avik-das.github.io/build-your-own-raytracer/",
+   "kind": ""
+  },
+  {
+   "lang": "Java",
+   "title": "Java**: _How to create your own simple 3D render engine in pure Java",
+   "url": "http://blog.rogach.org/2015/08/how-to-create-your-own-simple-3d-render.html",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript / Pseudocode",
+   "title": "JavaScript / Pseudocode**: _Computer Graphics from scratch",
+   "url": "https://www.gabrielgambetta.com/computer-graphics-from-scratch/00-introduction.html",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _A 3D Modeller",
+   "url": "http://aosabook.org/en/500L/a-3d-modeller.html",
+   "kind": ""
+  }
+ ],
+ "AI Model": [
+  {
+   "lang": "Python",
+   "title": "Python**: _A Large Language Model (LLM)",
+   "url": "https://github.com/rasbt/LLMs-from-scratch",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _A Reasoning Model (LLM with inference-time scaling, GRPO and distillation)",
+   "url": "https://github.com/rasbt/reasoning-from-scratch",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Diffusion Models for Image Generation",
+   "url": "https://huggingface.co/learn/diffusion-course/en/unit1/3",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _An LLM Evaluation Harness (test cases, runner, rule-based and LLM judges)",
+   "url": "https://machinelearningmastery.com/building-a-custom-llm-evaluation-harness-in-python-from-scratch/",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _RAG for Document Search",
+   "url": "https://github.com/langchain-ai/rag-from-scratch",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Building a Coding Agent From Scratch",
+   "url": "https://github.com/decodingai-magazine/building-a-coding-agent-from-scratch-course",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Sparse Autoencoders (toy models of superposition, then train your own SAE)",
+   "url": "https://learn.arena.education/chapter1_transformer_interp/34_superposition/",
+   "kind": ""
+  }
+ ],
+ "Augmented Reality": [
+  {
+   "lang": "C#",
+   "title": "C#**: _How To: Augmented Reality App Tutorial for Beginners with Vuforia and Unity 3D",
+   "url": "https://www.youtube.com/watch?v=uXNjNcqW4kY",
+   "kind": "video"
+  },
+  {
+   "lang": "C#",
+   "title": "C#**: _How To Unity ARCore",
+   "url": "https://www.youtube.com/playlist?list=PLKIKuXdn4ZMjuUAtdQfK1vwTZPQn_rgSv",
+   "kind": "video"
+  },
+  {
+   "lang": "C#",
+   "title": "C#**: _AR Portal Tutorial with Unity",
+   "url": "https://www.youtube.com/playlist?list=PLPCqNOwwN794Gz5fzUSi1p4OqLU0HTmvn",
+   "kind": "video"
+  },
+  {
+   "lang": "C#",
+   "title": "C#**: _How to create a Dragon in Augmented Reality in Unity ARCore",
+   "url": "https://www.youtube.com/watch?v=qTSDPkPyPqs",
+   "kind": "video"
+  },
+  {
+   "lang": "C#",
+   "title": "C#**: _How to Augmented Reality AR Tutorial: ARKit Portal to the Upside Down",
+   "url": "https://www.youtube.com/watch?v=Z5AmqMuNi08",
+   "kind": "video"
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Augmented Reality with Python and OpenCV",
+   "url": "https://bitesofcode.wordpress.com/2017/09/12/augmented-reality-with-python-and-opencv-part-1/",
+   "kind": ""
+  }
+ ],
+ "BitTorrent Client": [
+  {
+   "lang": "C#",
+   "title": "C#**: _Building a BitTorrent client from scratch in C#",
+   "url": "https://www.seanjoflynn.com/research/bittorrent.html",
+   "kind": ""
+  },
+  {
+   "lang": "Go",
+   "title": "Go**: _Building a BitTorrent client from the ground up in Go",
+   "url": "https://blog.jse.li/posts/torrent/",
+   "kind": ""
+  },
+  {
+   "lang": "Nim",
+   "title": "Nim**: _Writing a Bencode Parser",
+   "url": "https://xmonader.github.io/nimdays/day02_bencode.html",
+   "kind": ""
+  },
+  {
+   "lang": "Node.js",
+   "title": "Node.js**: _Write your own bittorrent client",
+   "url": "https://allenkim67.github.io/programming/2016/05/04/how-to-make-your-own-bittorrent-client.html",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _A BitTorrent client in Python 3.5",
+   "url": "http://markuseliasson.se/article/bittorrent-in-python/",
+   "kind": ""
+  }
+ ],
+ "Blockchain / Cryptocurrency": [
+  {
+   "lang": "ATS",
+   "title": "ATS**: _Functional Blockchain",
+   "url": "https://beta.observablehq.com/@galletti94/functional-blockchain",
+   "kind": ""
+  },
+  {
+   "lang": "Crystal",
+   "title": "Crystal**: _Write your own blockchain and PoW algorithm using Crystal",
+   "url": "https://medium.com/@bradford_hamilton/write-your-own-blockchain-and-pow-algorithm-using-crystal-d53d5d9d0c52",
+   "kind": ""
+  },
+  {
+   "lang": "Go",
+   "title": "Go**: _Building Blockchain in Go",
+   "url": "https://jeiwan.net/posts/building-blockchain-in-go-part-1/",
+   "kind": ""
+  },
+  {
+   "lang": "Go",
+   "title": "Go**: _Code your own blockchain in less than 200 lines of Go",
+   "url": "https://medium.com/@mycoralhealth/code-your-own-blockchain-in-less-than-200-lines-of-go-e296282bcffc",
+   "kind": ""
+  },
+  {
+   "lang": "Java",
+   "title": "Java**: _Creating Your First Blockchain with Java",
+   "url": "https://medium.com/programmers-blockchain/create-simple-blockchain-java-tutorial-from-scratch-6eeed3cb03fa",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _A cryptocurrency implementation in less than 1500 lines of code",
+   "url": "https://github.com/conradoqg/naivecoin",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Build your own Blockchain in JavaScript",
+   "url": "https://github.com/nambrot/blockchain-in-js",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Learn & Build a JavaScript Blockchain",
+   "url": "https://medium.com/digital-alchemy-holdings/learn-build-a-javascript-blockchain-part-1-ca61c285821e",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Creating a blockchain with JavaScript",
+   "url": "https://github.com/Savjee/SavjeeCoin",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _How To Launch Your Own Production-Ready Cryptocurrency",
+   "url": "https://hackernoon.com/how-to-launch-your-own-production-ready-cryptocurrency-ab97cb773371",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Writing a Blockchain in Node.js",
+   "url": "https://www.smashingmagazine.com/2020/02/cryptocurrency-blockchain-node-js/",
+   "kind": ""
+  },
+  {
+   "lang": "Kotlin",
+   "title": "Kotlin**: _Let’s implement a cryptocurrency in Kotlin",
+   "url": "https://medium.com/@vasilyf/lets-implement-a-cryptocurrency-in-kotlin-part-1-blockchain-8704069f8580",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Learn Blockchains by Building One",
+   "url": "https://hackernoon.com/learn-blockchains-by-building-one-117428612f46",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Build your own blockchain: a Python tutorial",
+   "url": "http://ecomunsing.com/build-your-own-blockchain",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _A Practical Introduction to Blockchain with Python",
+   "url": "http://adilmoujahid.com/posts/2018/03/intro-blockchain-bitcoin-python/",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Let’s Build the Tiniest Blockchain",
+   "url": "https://medium.com/crypto-currently/lets-build-the-tiniest-blockchain-e70965a248b",
+   "kind": ""
+  },
+  {
+   "lang": "Ruby",
+   "title": "Ruby**: _Programming Blockchains Step-by-Step (Manuscripts Book Edition)",
+   "url": "https://github.com/openblockchains/programming-blockchains",
+   "kind": ""
+  },
+  {
+   "lang": "Scala",
+   "title": "Scala**: _How to build a simple actor-based blockchain",
+   "url": "https://medium.freecodecamp.org/how-to-build-a-simple-actor-based-blockchain-aac1e996c177",
+   "kind": ""
+  },
+  {
+   "lang": "TypeScript",
+   "title": "TypeScript**: _Naivecoin: a tutorial for building a cryptocurrency",
+   "url": "https://lhartikk.github.io/",
+   "kind": ""
+  },
+  {
+   "lang": "TypeScript",
+   "title": "TypeScript**: _NaivecoinStake: a tutorial for building a cryptocurrency with the Proof of Stake consensus",
+   "url": "https://naivecoinstake.learn.uno/",
+   "kind": ""
+  },
+  {
+   "lang": "Rust",
+   "title": "Rust**: _Building A Blockchain in Rust & Substrate",
+   "url": "https://hackernoon.com/building-a-blockchain-in-rust-and-substrate-a-step-by-step-guide-for-developers-kc223ybp",
+   "kind": ""
+  }
+ ],
+ "Bot": [
+  {
+   "lang": "Haskell",
+   "title": "Haskell**: _Roll your own IRC bot",
+   "url": "https://wiki.haskell.org/Roll_your_own_IRC_bot",
+   "kind": ""
+  },
+  {
+   "lang": "Node.js",
+   "title": "Node.js**: _How to make a responsive telegram bot",
+   "url": "https://www.sohamkamani.com/blog/2016/09/21/making-a-telegram-bot/",
+   "kind": ""
+  },
+  {
+   "lang": "Node.js",
+   "title": "Node.js**: _Create a Discord bot",
+   "url": "https://discordjs.guide/",
+   "kind": ""
+  },
+  {
+   "lang": "Node.js",
+   "title": "Node.js**: _gifbot - Building a GitHub App",
+   "url": "https://blog.scottlogic.com/2017/05/22/gifbot-github-integration.html",
+   "kind": ""
+  },
+  {
+   "lang": "Node.js",
+   "title": "Node.js**: _Building A Simple AI Chatbot With Web Speech API And Node.js",
+   "url": "https://www.smashingmagazine.com/2017/08/ai-chatbot-web-speech-api-node-js/",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _How to Build Your First Slack Bot with Python",
+   "url": "https://www.fullstackpython.com/blog/build-first-slack-bot-python.html",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _How to build a Slack Bot with Python using Slack Events API & Django under 20 minute",
+   "url": "https://medium.com/freehunch/how-to-build-a-slack-bot-with-python-using-slack-events-api-django-under-20-minute-code-included-269c3a9bf64e",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Build a Reddit Bot",
+   "url": "https://pythonforengineers.com/blog/build-a-reddit-bot-part-1/",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _How To Make A Reddit Bot",
+   "url": "https://www.youtube.com/watch?v=krTUf7BpTc0",
+   "kind": "video"
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _How To Create a Telegram Bot Using Python",
+   "url": "https://www.freecodecamp.org/news/how-to-create-a-telegram-bot-using-python/",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Create a Twitter Bot in Python Using Tweepy",
+   "url": "https://medium.freecodecamp.org/creating-a-twitter-bot-in-python-with-tweepy-ac524157a607",
+   "kind": ""
+  },
+  {
+   "lang": "R",
+   "title": "R**: _Build A Cryptocurrency Trading Bot with R",
+   "url": "https://towardsdatascience.com/build-a-cryptocurrency-trading-bot-with-r-1445c429e1b1",
+   "kind": ""
+  },
+  {
+   "lang": "Rust",
+   "title": "Rust**: _A bot for Starcraft in Rust, C or any other language",
+   "url": "https://habr.com/en/post/436254/",
+   "kind": ""
+  }
+ ],
+ "Command-Line Tool": [
+  {
+   "lang": "Go",
+   "title": "Go**: _Visualize your local git contributions with Go",
+   "url": "https://flaviocopes.com/go-git-contributions/",
+   "kind": ""
+  },
+  {
+   "lang": "Go",
+   "title": "Go**: _Build a command line app with Go: lolcat",
+   "url": "https://flaviocopes.com/go-tutorial-lolcat/",
+   "kind": ""
+  },
+  {
+   "lang": "Go",
+   "title": "Go**: _Building a cli command with Go: cowsay",
+   "url": "https://flaviocopes.com/go-tutorial-cowsay/",
+   "kind": ""
+  },
+  {
+   "lang": "Go",
+   "title": "Go**: _Go CLI tutorial: fortune clone",
+   "url": "https://flaviocopes.com/go-tutorial-fortune/",
+   "kind": ""
+  },
+  {
+   "lang": "Nim",
+   "title": "Nim**: _Writing a stow alternative to manage dotfiles",
+   "url": "https://xmonader.github.io/nimdays/day06_nistow.html",
+   "kind": ""
+  },
+  {
+   "lang": "Node.js",
+   "title": "Node.js**: _Create a CLI tool in Javascript",
+   "url": "https://citw.dev/tutorial/create-your-own-cli-tool",
+   "kind": ""
+  },
+  {
+   "lang": "Rust",
+   "title": "Rust**: _Command line apps in Rust",
+   "url": "https://rust-cli.github.io/book/index.html",
+   "kind": ""
+  },
+  {
+   "lang": "Rust",
+   "title": "Rust**: _Writing a Command Line Tool in Rust",
+   "url": "https://mattgathu.dev/2017/08/29/writing-cli-app-rust.html",
+   "kind": ""
+  },
+  {
+   "lang": "Zig",
+   "title": "Zig**: _Build Your Own CLI App in Zig from Scratch",
+   "url": "https://rebuild-x.github.io/docs/#/./zig/terminal/cli",
+   "kind": ""
+  }
+ ],
+ "Database": [
+  {
+   "lang": "C",
+   "title": "C**: _Let's Build a Simple Database",
+   "url": "https://cstack.github.io/db_tutorial/",
+   "kind": ""
+  },
+  {
+   "lang": "C++",
+   "title": "C++**: _Build Your Own Redis from Scratch",
+   "url": "https://build-your-own.org/redis",
+   "kind": ""
+  },
+  {
+   "lang": "C#",
+   "title": "C#**: _Build Your Own Database",
+   "url": "https://web.archive.org/web/2017/https://www.codeproject.com/Articles/1029838/Build-Your-Own-Database",
+   "kind": ""
+  },
+  {
+   "lang": "Clojure",
+   "title": "Clojure**: _An Archaeology-Inspired Database",
+   "url": "http://aosabook.org/en/500L/an-archaeology-inspired-database.html",
+   "kind": ""
+  },
+  {
+   "lang": "Crystal",
+   "title": "Crystal**: _Why you should build your own NoSQL Database",
+   "url": "https://medium.com/@marceloboeira/why-you-should-build-your-own-nosql-database-9bbba42039f5",
+   "kind": ""
+  },
+  {
+   "lang": "Go",
+   "title": "Go**: _Build Your Own Database from Scratch: From B+Tree To SQL in 3000 Lines",
+   "url": "https://build-your-own.org/database/",
+   "kind": ""
+  },
+  {
+   "lang": "Go",
+   "title": "Go**: _Code a database in 45 steps: a series of test-driven small coding puzzles",
+   "url": "https://trialofcode.org/database/",
+   "kind": ""
+  },
+  {
+   "lang": "Go",
+   "title": "Go**: _Build Your Own Redis from Scratch",
+   "url": "https://www.build-redis-from-scratch.dev/en/introduction",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Dagoba: an in-memory graph database",
+   "url": "http://aosabook.org/en/500L/dagoba-an-in-memory-graph-database.html",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _DBDB: Dog Bed Database",
+   "url": "http://aosabook.org/en/500L/dbdb-dog-bed-database.html",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Write your own miniature Redis with Python",
+   "url": "http://charlesleifer.com/blog/building-a-simple-redis-server-with-python/",
+   "kind": ""
+  },
+  {
+   "lang": "Ruby",
+   "title": "Ruby**: _Build your own fast, persistent KV store in Ruby",
+   "url": "https://dineshgowda.com/posts/build-your-own-persistent-kv-store/",
+   "kind": ""
+  },
+  {
+   "lang": "Rust",
+   "title": "Rust**: _Mini-LSM: Build a Database Storage Engine in Rust",
+   "url": "https://skyzh.github.io/mini-lsm/",
+   "kind": ""
+  },
+  {
+   "lang": "Rust",
+   "title": "Rust**: _Build your own Redis client and server",
+   "url": "https://tokio.rs/tokio/tutorial/setup",
+   "kind": ""
+  },
+  {
+   "lang": "Rust",
+   "title": "Rust**: _Vector Database from Scratch",
+   "url": "https://skyzh.github.io/vector-db-from-scratch/",
+   "kind": ""
+  },
+  {
+   "lang": "Scala",
+   "title": "Scala**: _A Practical Guide to Building a Cost-Based Query Planner",
+   "url": "https://github.com/tuannh982/query-planner-guide",
+   "kind": ""
+  }
+ ],
+ "Distributed Systems": [
+  {
+   "lang": "Java",
+   "title": "Java**: _Building Your Own Kafka-like System From Scratch: A Step-by-Step Guide",
+   "url": "https://github.com/buildthingsuseful/build-your-own-kafka",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Clustering by Consensus",
+   "url": "https://aosabook.org/en/500L/clustering-by-consensus.html",
+   "kind": ""
+  }
+ ],
+ "Docker": [
+  {
+   "lang": "C",
+   "title": "C**: _Linux containers in 500 lines of code",
+   "url": "https://blog.lizzie.io/linux-containers-in-500-loc.html",
+   "kind": ""
+  },
+  {
+   "lang": "Go",
+   "title": "Go**: _Build Your Own Container Using Less than 100 Lines of Go",
+   "url": "https://www.infoq.com/articles/build-a-container-golang",
+   "kind": ""
+  },
+  {
+   "lang": "Go",
+   "title": "Go**: _Building a container from scratch in Go",
+   "url": "https://www.youtube.com/watch?v=8fi7uSYlOdc",
+   "kind": "video"
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _A workshop on Linux containers: Rebuild Docker from Scratch",
+   "url": "https://github.com/Fewbytes/rubber-docker",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _A proof-of-concept imitation of Docker, written in 100% Python",
+   "url": "https://github.com/tonybaloney/mocker",
+   "kind": ""
+  },
+  {
+   "lang": "Shell",
+   "title": "Shell**: _Docker implemented in around 100 lines of bash",
+   "url": "https://github.com/p8952/bocker",
+   "kind": ""
+  }
+ ],
+ "Emulator / Virtual Machine": [
+  {
+   "lang": "C",
+   "title": "C**: _Home-grown bytecode interpreters",
+   "url": "https://medium.com/bumble-tech/home-grown-bytecode-interpreters-51e12d59b25c",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _Virtual machine in C",
+   "url": "http://web.archive.org/web/20200121100942/https://blog.felixangell.com/virtual-machine-in-c/",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _Write your Own Virtual Machine",
+   "url": "https://justinmeiners.github.io/lc3-vm/",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _Writing a Game Boy emulator, Cinoop",
+   "url": "https://cturt.github.io/cinoop.html",
+   "kind": ""
+  },
+  {
+   "lang": "C++",
+   "title": "C++**: _How to write an emulator (CHIP-8 interpreter)",
+   "url": "https://multigesture.net/articles/how-to-write-an-emulator-chip-8-interpreter/",
+   "kind": ""
+  },
+  {
+   "lang": "C++",
+   "title": "C++**: _Emulation tutorial (CHIP-8 interpreter)",
+   "url": "http://www.codeslinger.co.uk/pages/projects/chip8.html",
+   "kind": ""
+  },
+  {
+   "lang": "C++",
+   "title": "C++**: _Emulation tutorial (GameBoy emulator)",
+   "url": "http://www.codeslinger.co.uk/pages/projects/gameboy.html",
+   "kind": ""
+  },
+  {
+   "lang": "C++",
+   "title": "C++**: _Emulation tutorial (Master System emulator)",
+   "url": "http://www.codeslinger.co.uk/pages/projects/mastersystem/memory.html",
+   "kind": ""
+  },
+  {
+   "lang": "C++",
+   "title": "C++**: _NES Emulator From Scratch",
+   "url": "https://www.youtube.com/playlist?list=PLrOv9FMX8xJHqMvSGB_9G9nZZ_4IgteYf",
+   "kind": "video"
+  },
+  {
+   "lang": "Common Lisp",
+   "title": "Common Lisp**: _CHIP-8 in Common Lisp",
+   "url": "http://stevelosh.com/blog/2016/12/chip8-cpu/",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _GameBoy Emulation in JavaScript",
+   "url": "http://imrannazar.com/GameBoy-Emulation-in-JavaScript",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Emulation Basics: Write your own Chip 8 Emulator/Interpreter",
+   "url": "http://omokute.blogspot.com.br/2012/06/emulation-basics-write-your-own-chip-8.html",
+   "kind": ""
+  },
+  {
+   "lang": "Rust",
+   "title": "Rust**: _0dmg: Learning Rust by building a partial Game Boy emulator",
+   "url": "https://jeremybanks.github.io/0dmg/",
+   "kind": ""
+  }
+ ],
+ "Front-end Framework / Library": [
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _WTF is JSX (Let's Build a JSX Renderer)",
+   "url": "https://jasonformat.com/wtf-is-jsx/",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _A DIY guide to build your own React",
+   "url": "https://github.com/pomber/didact",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Building React From Scratch",
+   "url": "https://www.youtube.com/watch?v=_MAD4Oly9yg",
+   "kind": "video"
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Gooact: React in 160 lines of JavaScript",
+   "url": "https://medium.com/@sweetpalma/gooact-react-in-160-lines-of-javascript-44e0742ad60f",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Learn how React Reconciler package works by building your own lightweight React DOM",
+   "url": "https://hackernoon.com/learn-you-some-custom-react-renderers-aed7164a4199",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Build Yourself a Redux",
+   "url": "https://zapier.com/engineering/how-to-build-redux/",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Let’s Write Redux!",
+   "url": "https://www.jamasoftware.com/blog/lets-write-redux/",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Redux: Implementing Store from Scratch",
+   "url": "https://egghead.io/lessons/react-redux-implementing-store-from-scratch",
+   "kind": "video"
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Build Your own Simplified AngularJS in 200 Lines of JavaScript",
+   "url": "https://blog.mgechev.com/2015/03/09/build-learn-your-own-light-lightweight-angularjs/",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Make Your Own AngularJS",
+   "url": "http://teropa.info/blog/2013/11/03/make-your-own-angular-part-1-scopes-and-digest.html",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _How to write your own Virtual DOM",
+   "url": "https://medium.com/@deathmood/how-to-write-your-own-virtual-dom-ee74acc13060",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Building a frontend framework, from scratch, with components (templating, state, VDOM)",
+   "url": "https://mfrachet.github.io/create-frontend-framework/",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Build your own React",
+   "url": "https://pomb.us/build-your-own-react/",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Building a Custom React Renderer",
+   "url": "https://youtu.be/CGpMlWVcHok",
+   "kind": "video"
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Build your own Svelte",
+   "url": "https://www.youtube.com/playlist?list=PLoKaNN3BjQX1OQmFzK9SJnFXEurm1-UxQ",
+   "kind": "video"
+  },
+  {
+   "lang": "TypeScript",
+   "title": "TypeScript**: _chibivue",
+   "url": "https://book.chibivue.land/",
+   "kind": ""
+  }
+ ],
+ "Game": [
+  {
+   "lang": "C",
+   "title": "C**: _Handmade Hero",
+   "url": "https://handmadehero.org/",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _How to Program an NES game in C",
+   "url": "https://nesdoug.com/",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _Chess Engine In C",
+   "url": "https://www.youtube.com/playlist?list=PLZ1QII7yudbc-Ky058TEaOstZHVbT-2hg",
+   "kind": "video"
+  },
+  {
+   "lang": "C",
+   "title": "C**: _Let's Make: Dangerous Dave",
+   "url": "https://www.youtube.com/playlist?list=PLSkJey49cOgTSj465v2KbLZ7LMn10bCF9",
+   "kind": "video"
+  },
+  {
+   "lang": "C",
+   "title": "C**: _Learn Video Game Programming in C",
+   "url": "https://www.youtube.com/playlist?list=PLT6WFYYZE6uLMcPGS3qfpYm7T_gViYMMt",
+   "kind": "video"
+  },
+  {
+   "lang": "C",
+   "title": "C**: _Coding A Sudoku Solver in C",
+   "url": "https://www.youtube.com/playlist?list=PLkTXsX7igf8edTYU92nU-f5Ntzuf-RKvW",
+   "kind": "video"
+  },
+  {
+   "lang": "C",
+   "title": "C**: _Coding a Rogue/Nethack RPG in C",
+   "url": "https://www.youtube.com/playlist?list=PLkTXsX7igf8erbWGYT4iSAhpnJLJ0Nk5G",
+   "kind": "video"
+  },
+  {
+   "lang": "C",
+   "title": "C**: _On Tetris and Reimplementation",
+   "url": "https://brennan.io/2015/06/12/tetris-reimplementation/",
+   "kind": ""
+  },
+  {
+   "lang": "C++",
+   "title": "C++**: _Breakout",
+   "url": "https://learnopengl.com/In-Practice/2D-Game/Breakout",
+   "kind": ""
+  },
+  {
+   "lang": "C++",
+   "title": "C++**: _Beginning Game Programming v2.0",
+   "url": "http://lazyfoo.net/tutorials/SDL/",
+   "kind": ""
+  },
+  {
+   "lang": "C++",
+   "title": "C++**: _Tetris tutorial in C++ platform independent focused in game logic for beginners",
+   "url": "http://javilop.com/gamedev/tetris-tutorial-in-c-platform-independent-focused-in-game-logic-for-beginners/",
+   "kind": ""
+  },
+  {
+   "lang": "C++",
+   "title": "C++**: _Remaking Cavestory in C++",
+   "url": "https://www.youtube.com/watch?v=ETvApbD5xRo&list=PLNOBk_id22bw6LXhrGfhVwqQIa-M2MsLa",
+   "kind": "video"
+  },
+  {
+   "lang": "C++",
+   "title": "C++**: _Reconstructing Cave Story",
+   "url": "https://www.youtube.com/playlist?list=PL006xsVEsbKjSKBmLu1clo85yLrwjY67X",
+   "kind": "video"
+  },
+  {
+   "lang": "C++",
+   "title": "C++**: _Space Invaders from Scratch",
+   "url": "http://nicktasios.nl/posts/space-invaders-from-scratch-part-1.html",
+   "kind": ""
+  },
+  {
+   "lang": "C#",
+   "title": "C#**: _Learn C# by Building a Simple RPG",
+   "url": "http://scottlilly.com/learn-c-by-building-a-simple-rpg-index/",
+   "kind": ""
+  },
+  {
+   "lang": "C#",
+   "title": "C#**: _Creating a Roguelike Game in C#",
+   "url": "https://roguesharp.wordpress.com/",
+   "kind": ""
+  },
+  {
+   "lang": "C#",
+   "title": "C#**: _Build a C#/WPF RPG",
+   "url": "https://scottlilly.com/build-a-cwpf-rpg/",
+   "kind": ""
+  },
+  {
+   "lang": "Go",
+   "title": "Go**: _Games With Go",
+   "url": "https://www.youtube.com/playlist?list=PLDZujg-VgQlZUy1iCqBbe5faZLMkA3g2x",
+   "kind": "video"
+  },
+  {
+   "lang": "Java",
+   "title": "Java**: _How to Make a 2D Game in Java",
+   "url": "https://www.youtube.com/watch?v=om59cwR7psI&list=PL_QPQmz5C6WUF-pOQDsbsKbaBZqXj4qSq",
+   "kind": "video"
+  },
+  {
+   "lang": "Java",
+   "title": "Java**: _Code a 2D Game Engine using Java - Full Course for Beginners",
+   "url": "https://www.youtube.com/watch?v=025QFeZfeyM",
+   "kind": "video"
+  },
+  {
+   "lang": "Java",
+   "title": "Java**: _3D Game Development with LWJGL 3",
+   "url": "https://ahbejarano.gitbook.io/lwjglgamedev/",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _2D breakout game using Phaser",
+   "url": "https://developer.mozilla.org/en-US/docs/Games/Tutorials/2D_breakout_game_Phaser",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _How to Make Flappy Bird in HTML5 With Phaser",
+   "url": "http://www.lessmilk.com/tutorial/flappy-bird-phaser-1",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Developing Games with React, Redux, and SVG",
+   "url": "https://auth0.com/blog/developing-games-with-react-redux-and-svg-part-1/",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Build your own 8-Ball Pool game from scratch",
+   "url": "https://www.youtube.com/watch?v=aXwCrtAo4Wc",
+   "kind": "video"
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _How to Make Your First Roguelike",
+   "url": "https://gamedevelopment.tutsplus.com/tutorials/how-to-make-your-first-roguelike--gamedev-13677",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Think like a programmer: How to build Snake using only JavaScript, HTML & CSS",
+   "url": "https://www.freecodecamp.org/news/think-like-a-programmer-how-to-build-snake-using-only-javascript-html-and-css-7b1479c3339e/",
+   "kind": ""
+  },
+  {
+   "lang": "Lua",
+   "title": "Lua**: _BYTEPATH",
+   "url": "https://github.com/SSYGEN/blog/issues/30",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Developing Games With PyGame",
+   "url": "https://pythonprogramming.net/pygame-python-3-part-1-intro/",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Making Games with Python & Pygame",
+   "url": "https://inventwithpython.com/makinggames.pdf",
+   "kind": "pdf"
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Roguelike Tutorial Revised",
+   "url": "http://rogueliketutorials.com/",
+   "kind": ""
+  },
+  {
+   "lang": "Ruby",
+   "title": "Ruby**: _Developing Games With Ruby",
+   "url": "https://leanpub.com/developing-games-with-ruby/read",
+   "kind": ""
+  },
+  {
+   "lang": "Ruby",
+   "title": "Ruby**: _Ruby Snake",
+   "url": "https://www.diatomenterprises.com/gamedev-on-ruby-why-not/",
+   "kind": ""
+  },
+  {
+   "lang": "Rust",
+   "title": "Rust**: _Adventures in Rust: A Basic 2D Game",
+   "url": "https://a5huynh.github.io/posts/2018/adventures-in-rust/",
+   "kind": ""
+  },
+  {
+   "lang": "Rust",
+   "title": "Rust**: _Roguelike Tutorial in Rust + tcod",
+   "url": "https://tomassedovic.github.io/roguelike-tutorial/",
+   "kind": ""
+  }
+ ],
+ "Git": [
+  {
+   "lang": "Haskell",
+   "title": "Haskell**: _Reimplementing “git clone” in Haskell from the bottom up",
+   "url": "http://stefan.saasen.me/articles/git-clone-in-haskell-from-the-bottom-up/",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Gitlet",
+   "url": "http://gitlet.maryrosecook.com/docs/gitlet.html",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Build GIT - Learn GIT",
+   "url": "https://kushagra.dev/blog/build-git-learn-git/",
+   "kind": ""
+  },
+  {
+   "lang": "PHP",
+   "title": "PHP**: _Build And Learn Git With PHP",
+   "url": "https://omar-ahmed-elshiekh.github.io/git-php-doc-website/",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Just enough of a Git client to create a repo, commit, and push itself to GitHub",
+   "url": "https://benhoyt.com/writings/pygit/",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Write yourself a Git!",
+   "url": "https://wyag.thb.lt/",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _ugit: Learn Git Internals by Building Git Yourself",
+   "url": "https://www.leshenko.net/p/ugit/",
+   "kind": ""
+  },
+  {
+   "lang": "Ruby",
+   "title": "Ruby**: _Rebuilding Git in Ruby",
+   "url": "https://robots.thoughtbot.com/rebuilding-git-in-ruby",
+   "kind": ""
+  }
+ ],
+ "Memory Allocator": [
+  {
+   "lang": "C",
+   "title": "C**: _Malloc is not magic -- Implementing your own memory allocator",
+   "url": "https://medium.com/p/e0354e914402",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _Malloc tutorial",
+   "url": "https://danluu.com/malloc-tutorial/",
+   "kind": ""
+  }
+ ],
+ "Network Stack": [
+  {
+   "lang": "C",
+   "title": "C**: _Beej's Guide to Network Programming",
+   "url": "http://beej.us/guide/bgnet/",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _Let's code a TCP/IP stack",
+   "url": "http://www.saminiir.com/lets-code-tcp-ip-stack-1-ethernet-arp/",
+   "kind": ""
+  },
+  {
+   "lang": "C / Python",
+   "title": "C / Python**: _Build your own VPN/Virtual Switch",
+   "url": "https://github.com/peiyuanix/build-your-own-zerotier",
+   "kind": ""
+  },
+  {
+   "lang": "Ruby",
+   "title": "Ruby**: _How to build a network stack in Ruby",
+   "url": "https://medium.com/geckoboard-under-the-hood/how-to-build-a-network-stack-in-ruby-f73aeb1b661b",
+   "kind": ""
+  }
+ ],
+ "Neural Network": [
+  {
+   "lang": "C#",
+   "title": "C#**: _Neural Network OCR",
+   "url": "https://web.archive.org/web/2012/http://www.codeproject.com/Articles/11285/Neural-Network-OCR",
+   "kind": ""
+  },
+  {
+   "lang": "F#",
+   "title": "F#**: _Building Neural Networks in F#: Part 1",
+   "url": "https://medium.com/data-science/building-neural-networks-in-f-part-1-a2832ae972e6",
+   "kind": ""
+  },
+  {
+   "lang": "F#",
+   "title": "F#**: _Building Neural Networks in F#: Part 2",
+   "url": "https://medium.com/data-science/building-neural-networks-in-f-part-2-training-evaluation-5e3a68889da6",
+   "kind": ""
+  },
+  {
+   "lang": "Go",
+   "title": "Go**: _Build a multilayer perceptron with Golang",
+   "url": "https://made2591.github.io/posts/neuralnetwork",
+   "kind": ""
+  },
+  {
+   "lang": "Go",
+   "title": "Go**: _How to build a simple artificial neural network with Go",
+   "url": "https://sausheong.github.io/posts/how-to-build-a-simple-artificial-neural-network-with-go/",
+   "kind": ""
+  },
+  {
+   "lang": "Go",
+   "title": "Go**: _Building a Neural Net from Scratch in Go",
+   "url": "https://datadan.io/blog/neural-net-with-go",
+   "kind": ""
+  },
+  {
+   "lang": "Haskell",
+   "title": "Haskell**: _Practical Dependent Types in Haskell: Type-Safe Neural Networks (Part 1)",
+   "url": "https://blog.jle.im/entry/practical-dependent-types-in-haskell-1.html",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript / Java",
+   "title": "JavaScript / Java**: _Neural Networks - The Nature of Code",
+   "url": "https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aCibgK1PTWWu9by6XFdCfh",
+   "kind": "video"
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Neural networks from scratch for JavaScript linguists (Part1 — The Perceptron)",
+   "url": "https://hackernoon.com/neural-networks-from-scratch-for-javascript-linguists-part1-the-perceptron-632a4d1fbad2",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _A Neural Network in 11 lines of Python",
+   "url": "https://iamtrask.github.io/2015/07/12/basic-python-network/",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Build Deep Learning From Scratch (reimplement PyTorch internals across 34 stages)",
+   "url": "https://github.com/roiamiel1/Build-Deep-Learning-From-Scratch",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Implement a Neural Network from Scratch",
+   "url": "https://victorzhou.com/blog/intro-to-neural-networks/",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Optical Character Recognition (OCR)",
+   "url": "http://aosabook.org/en/500L/optical-character-recognition-ocr.html",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Traffic signs classification with a convolutional network",
+   "url": "https://navoshta.com/traffic-signs-classification/",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Generate Music using LSTM Neural Network in Keras",
+   "url": "https://towardsdatascience.com/how-to-generate-music-using-a-lstm-neural-network-in-keras-68786834d4c5",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _An Introduction to Convolutional Neural Networks",
+   "url": "https://victorzhou.com/blog/intro-to-cnns-part-1/",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Neural Networks: Zero to Hero",
+   "url": "https://www.youtube.com/playlist?list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Neural Networks and Deep Learning",
+   "url": "http://neuralnetworksanddeeplearning.com/",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _SlowTorch: Implementation of PyTorch from the ground up in 100% pure Python",
+   "url": "https://github.com/xames3/slowtorch",
+   "kind": ""
+  },
+  {
+   "lang": "Rust",
+   "title": "Rust**: _Deep Learning from First Principles",
+   "url": "https://ai.palashkantikundu.in",
+   "kind": ""
+  }
+ ],
+ "Operating System": [
+  {
+   "lang": "Assembly",
+   "title": "Assembly**: _Writing a Tiny x86 Bootloader",
+   "url": "http://joebergeron.io/posts/post_two.html",
+   "kind": ""
+  },
+  {
+   "lang": "Assembly",
+   "title": "Assembly**: _Baking Pi – Operating Systems Development",
+   "url": "http://www.cl.cam.ac.uk/projects/raspberrypi/tutorials/os/index.html",
+   "kind": ""
+  },
+  {
+   "lang": "Assembly",
+   "title": "Assembly**: _[Part 1] Simple Bootloader for Linux",
+   "url": "https://medium.com/@7amza.dridi/part-1-simple-bootloader-for-linux-6fec2ba20346",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _Building a software and hardware stack for a simple computer from scratch",
+   "url": "https://www.youtube.com/watch?v=ZjwvMcP3Nf0&list=PLU94OURih-CiP4WxKSMt3UcwMSDM3aTtX",
+   "kind": "video"
+  },
+  {
+   "lang": "C",
+   "title": "C**: _Operating Systems: From 0 to 1",
+   "url": "https://tuhdo.github.io/os01/",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _The little book about OS development",
+   "url": "https://littleosbook.github.io/",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _Roll your own toy UNIX-clone OS",
+   "url": "https://web.archive.org/web/2020/https://jamesmolloy.co.uk/tutorial_html/",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _Kernel 101 – Let’s write a Kernel",
+   "url": "https://arjunsreedharan.org/post/82710718100/kernel-101-lets-write-a-kernel",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _Kernel 201 – Let’s write a Kernel with keyboard and screen support",
+   "url": "https://arjunsreedharan.org/post/99370248137/kernel-201-lets-write-a-kernel-with-keyboard",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _Build a minimal multi-tasking kernel for ARM from scratch",
+   "url": "https://github.com/jserv/mini-arm-os",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _How to create an OS from scratch",
+   "url": "https://github.com/cfenollosa/os-tutorial",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _Hack the virtual memory",
+   "url": "https://blog.holbertonschool.com/hack-the-virtual-memory-c-strings-proc/",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _Learning operating system development using Linux kernel and Raspberry Pi",
+   "url": "https://github.com/s-matyukevich/raspberry-pi-os",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _Operating systems development for Dummies",
+   "url": "https://medium.com/@lduck11007/operating-systems-development-for-dummies-3d4d786e8ac",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _Operating System in 1,000 Lines",
+   "url": "https://operating-system-in-1000-lines.vercel.app/en/",
+   "kind": ""
+  },
+  {
+   "lang": "C++",
+   "title": "C++**: _Write your own Operating System",
+   "url": "https://www.youtube.com/playlist?list=PLHh55M_Kq4OApWScZyPl5HhgsTJS9MZ6M",
+   "kind": "video"
+  },
+  {
+   "lang": "C++",
+   "title": "C++**: _Writing a Bootloader",
+   "url": "http://3zanders.co.uk/2017/10/13/writing-a-bootloader/",
+   "kind": ""
+  },
+  {
+   "lang": "Rust",
+   "title": "Rust**: _Writing an OS in Rust",
+   "url": "https://os.phil-opp.com/",
+   "kind": ""
+  },
+  {
+   "lang": "Rust",
+   "title": "Rust**: _Add RISC-V Rust Operating System Tutorial",
+   "url": "https://osblog.stephenmarz.com/",
+   "kind": ""
+  },
+  {
+   "lang": "(any)",
+   "title": "(any)**: _Linux from scratch",
+   "url": "https://linuxfromscratch.org/lfs",
+   "kind": ""
+  }
+ ],
+ "Physics Engine": [
+  {
+   "lang": "C",
+   "title": "C**: _Video Game Physics Tutorial",
+   "url": "https://www.toptal.com/game/video-game-physics-part-i-an-introduction-to-rigid-body-dynamics",
+   "kind": ""
+  },
+  {
+   "lang": "C++",
+   "title": "C++**: _Game physics series by Allen Chou",
+   "url": "http://allenchou.net/game-physics-series/",
+   "kind": ""
+  },
+  {
+   "lang": "C++",
+   "title": "C++**: _How to Create a Custom Physics Engine",
+   "url": "https://gamedevelopment.tutsplus.com/series/how-to-create-a-custom-physics-engine--gamedev-12715",
+   "kind": ""
+  },
+  {
+   "lang": "C++",
+   "title": "C++**: _3D Physics Engine Tutorial",
+   "url": "https://www.youtube.com/playlist?list=PLEETnX-uPtBXm1KEr_2zQ6K_0hoGH6JJ0",
+   "kind": "video"
+  },
+  {
+   "lang": "C#",
+   "title": "C#**: _Let's Make a Physics Engine",
+   "url": "https://www.youtube.com/playlist?list=PLSlpr6o9vURwq3oxVZSimY8iC-cdd3kIs",
+   "kind": "video"
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _How Physics Engines Work",
+   "url": "http://buildnewgames.com/gamephysics/",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Broad Phase Collision Detection Using Spatial Partitioning",
+   "url": "http://buildnewgames.com/broad-phase-collision-detection/",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Build a simple 2D physics engine for JavaScript games",
+   "url": "https://developer.ibm.com/tutorials/wa-build2dphysicsengine/?mhsrc=ibmsearch_a&mhq=2dphysic",
+   "kind": ""
+  }
+ ],
+ "Processor": [
+  {
+   "lang": "Verilog",
+   "title": "Verilog**: _From Blinker to RISC-V",
+   "url": "https://github.com/BrunoLevy/learn-fpga/tree/master/FemtoRV/TUTORIALS/FROM_BLINKER_TO_RISCV",
+   "kind": ""
+  }
+ ],
+ "Programming Language": [
+  {
+   "lang": "(any)",
+   "title": "(any)**: _mal - Make a Lisp",
+   "url": "https://github.com/kanaka/mal#mal---make-a-lisp",
+   "kind": ""
+  },
+  {
+   "lang": "Assembly",
+   "title": "Assembly**: _Jonesforth",
+   "url": "https://github.com/nornagon/jonesforth/blob/master/jonesforth.S",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _Baby's First Garbage Collector",
+   "url": "http://journal.stuffwithstuff.com/2013/12/08/babys-first-garbage-collector/",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _Build Your Own Lisp: Learn C and build your own programming language in 1000 lines of code",
+   "url": "http://www.buildyourownlisp.com/",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _Writing a Simple Garbage Collector in C",
+   "url": "http://maplant.com/gc.html",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _C interpreter that interprets itself.",
+   "url": "https://github.com/lotabout/write-a-C-interpreter",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _A C & x86 version of the \"Let's Build a Compiler\" by Jack Crenshaw",
+   "url": "https://github.com/lotabout/Let-s-build-a-compiler",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _Crafting Interpreters: A Bytecode Virtual Machine",
+   "url": "http://craftinginterpreters.com/a-bytecode-virtual-machine.html",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _A journey explaining how to build a compiler from scratch",
+   "url": "https://github.com/DoctorWkt/acwj",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _Compiling a Lisp_ (Lisp compiler to x86-64 machine code)",
+   "url": "https://bernsteinbear.com/blog/compiling-a-lisp-0/",
+   "kind": ""
+  },
+  {
+   "lang": "C++",
+   "title": "C++**: _Writing Your Own Toy Compiler Using Flex",
+   "url": "https://gnuu.org/2009/09/18/writing-your-own-toy-compiler/",
+   "kind": ""
+  },
+  {
+   "lang": "C++",
+   "title": "C++**: _How to Create a Compiler",
+   "url": "https://www.youtube.com/watch?v=eF9qWbuQLuw",
+   "kind": "video"
+  },
+  {
+   "lang": "C++",
+   "title": "C++**: _Kaleidoscope: Implementing a Language with LLVM",
+   "url": "https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/index.html",
+   "kind": ""
+  },
+  {
+   "lang": "C++ & OCaml",
+   "title": "C++ & OCaml**: _How I wrote my own \"proper\" programming language in OCaml and C++",
+   "url": "https://mukulrathi.com/create-your-own-programming-language/intro-to-compiler/",
+   "kind": ""
+  },
+  {
+   "lang": "F#",
+   "title": "F#**: _Understanding Parser Combinators",
+   "url": "https://fsharpforfunandprofit.com/posts/understanding-parser-combinators/",
+   "kind": ""
+  },
+  {
+   "lang": "Elixir",
+   "title": "Elixir**: _Demystifying compilers by writing your own",
+   "url": "https://www.youtube.com/watch?v=zMJYoYwOCd4",
+   "kind": "video"
+  },
+  {
+   "lang": "Go",
+   "title": "Go**: _The Super Tiny Compiler",
+   "url": "https://github.com/hazbo/the-super-tiny-compiler",
+   "kind": ""
+  },
+  {
+   "lang": "Go",
+   "title": "Go**: _Lexical Scanning in Go",
+   "url": "https://www.youtube.com/watch?v=HxaD_trXwRE",
+   "kind": "video"
+  },
+  {
+   "lang": "Haskell",
+   "title": "Haskell**: _Let's Build a Compiler",
+   "url": "https://g-ford.github.io/cradle/",
+   "kind": ""
+  },
+  {
+   "lang": "Haskell",
+   "title": "Haskell**: _Write You a Haskell",
+   "url": "https://web.archive.org/web/2020/https://dev.stephendiehl.com/fun/",
+   "kind": ""
+  },
+  {
+   "lang": "Haskell",
+   "title": "Haskell**: _Write Yourself a Scheme in 48 Hours",
+   "url": "https://en.wikibooks.org/wiki/Write_Yourself_a_Scheme_in_48_Hours",
+   "kind": ""
+  },
+  {
+   "lang": "Haskell",
+   "title": "Haskell**: _Write You A Scheme",
+   "url": "https://www.wespiser.com/writings/wyas/home.html",
+   "kind": ""
+  },
+  {
+   "lang": "Java",
+   "title": "Java**: _Crafting Interpreters: A Tree-Walk Interpreter",
+   "url": "http://craftinginterpreters.com/a-tree-walk-interpreter.html",
+   "kind": ""
+  },
+  {
+   "lang": "Java",
+   "title": "Java**: _Creating JVM Language",
+   "url": "http://jakubdziworski.github.io/categories.html#Enkel-ref",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _The Super Tiny Compiler",
+   "url": "https://github.com/jamiebuilds/the-super-tiny-compiler",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _The Super Tiny Interpreter",
+   "url": "https://github.com/keyz/the-super-tiny-interpreter",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Little Lisp interpreter",
+   "url": "https://maryrosecook.com/blog/post/little-lisp-interpreter",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _How to implement a programming language in JavaScript",
+   "url": "http://lisperator.net/pltut/",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Let’s go write a Lisp",
+   "url": "https://idiocy.org/lets-go-write-a-lisp/part-1.html",
+   "kind": ""
+  },
+  {
+   "lang": "OCaml",
+   "title": "OCaml**: _Writing a C Compiler",
+   "url": "https://norasandler.com/2017/11/29/Write-a-Compiler.html",
+   "kind": ""
+  },
+  {
+   "lang": "OCaml",
+   "title": "OCaml**: _Writing a Lisp, the series",
+   "url": "https://bernsteinbear.com/blog/lisp/",
+   "kind": ""
+  },
+  {
+   "lang": "Pascal",
+   "title": "Pascal**: _Let's Build a Compiler",
+   "url": "https://compilers.iecc.com/crenshaw/",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _A Python Interpreter Written in Python",
+   "url": "http://aosabook.org/en/500L/a-python-interpreter-written-in-python.html",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _lisp.py: Make your own Lisp interpreter",
+   "url": "http://khamidou.com/compilers/lisp.py/",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _How to Write a Lisp Interpreter in Python",
+   "url": "http://norvig.com/lispy.html",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Let’s Build A Simple Interpreter",
+   "url": "https://ruslanspivak.com/lsbasi-part1/",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Make Your Own Simple Interpreted Programming Language",
+   "url": "https://www.youtube.com/watch?v=dj9CBS3ikGA&list=PLZQftyCk7_SdoVexSmwy_tBgs7P0b97yD&index=1",
+   "kind": "video"
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _From Source Code To Machine Code: Build Your Own Compiler From Scratch",
+   "url": "https://build-your-own.org/compiler/",
+   "kind": ""
+  },
+  {
+   "lang": "Racket",
+   "title": "Racket**: _Beautiful Racket: How to make your own programming languages with Racket",
+   "url": "https://beautifulracket.com/",
+   "kind": ""
+  },
+  {
+   "lang": "Ruby",
+   "title": "Ruby**: _A Compiler From Scratch",
+   "url": "https://www.destroyallsoftware.com/screencasts/catalog/a-compiler-from-scratch",
+   "kind": ""
+  },
+  {
+   "lang": "Ruby",
+   "title": "Ruby**: _Markdown compiler from scratch in Ruby",
+   "url": "https://blog.beezwax.net/2017/07/07/writing-a-markdown-compiler/",
+   "kind": ""
+  },
+  {
+   "lang": "Rust",
+   "title": "Rust**: _Learning Parser Combinators With Rust",
+   "url": "https://bodil.lol/parser-combinators/",
+   "kind": ""
+  },
+  {
+   "lang": "Swift",
+   "title": "Swift**: _Building a LISP from scratch with Swift",
+   "url": "https://www.uraimo.com/2017/02/05/building-a-lisp-from-scratch-with-swift/",
+   "kind": ""
+  },
+  {
+   "lang": "TypeScript",
+   "title": "TypeScript**: _Build your own WebAssembly Compiler",
+   "url": "https://blog.scottlogic.com/2019/05/17/webassembly-compiler.html",
+   "kind": ""
+  }
+ ],
+ "Regex Engine": [
+  {
+   "lang": "C",
+   "title": "C**: _A Regular Expression Matcher",
+   "url": "https://www.cs.princeton.edu/courses/archive/spr09/cos333/beautiful.html",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _Regular Expression Matching Can Be Simple And Fast",
+   "url": "https://swtch.com/~rsc/regexp/regexp1.html",
+   "kind": ""
+  },
+  {
+   "lang": "Go",
+   "title": "Go**: _How to build a regex engine from scratch",
+   "url": "https://rhaeguard.github.io/posts/regex",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Build a Regex Engine in Less than 40 Lines of Code",
+   "url": "https://nickdrane.com/build-your-own-regex/",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _How to implement regular expressions in functional javascript using derivatives",
+   "url": "http://dpk.io/dregs/toydregs",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Implementing a Regular Expression Engine",
+   "url": "https://deniskyashif.com/2019/02/17/implementing-a-regular-expression-engine/",
+   "kind": ""
+  },
+  {
+   "lang": "Perl",
+   "title": "Perl**: _How Regexes Work",
+   "url": "https://perl.plover.com/Regex/article.html",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Build Your Own Regular Expression Engines: Backtracking, NFA, DFA",
+   "url": "https://build-your-own.org/b2a/r0_intro",
+   "kind": ""
+  },
+  {
+   "lang": "Scala",
+   "title": "Scala**: _No Magic: Regular Expressions",
+   "url": "https://rcoh.svbtle.com/no-magic-regular-expressions",
+   "kind": ""
+  }
+ ],
+ "Search Engine": [
+  {
+   "lang": "CSS",
+   "title": "CSS**: _How we built the real demo for our fake CSS API client",
+   "url": "https://www.algolia.com/blog/engineering/real-demo-fake-css-api-client",
+   "kind": ""
+  },
+  {
+   "lang": "Java",
+   "title": "Java**: _Build your own Search Engine from Scratch in Java",
+   "url": "https://www.0xkishan.com/blogs/build-your-own-search-engine-from-scratch-in-java/",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Building a search engine using Redis and redis-py",
+   "url": "http://www.dr-josiah.com/2010/07/building-search-engine-using-redis-and.html",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Building a Vector Space Indexing Engine in Python",
+   "url": "https://boyter.org/2010/08/build-vector-space-search-engine-python/",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Building A Python-Based Search Engine",
+   "url": "https://www.youtube.com/watch?v=cY7pE7vX6MU",
+   "kind": "video"
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Making text search learn from feedback",
+   "url": "https://medium.com/filament-ai/making-text-search-learn-from-feedback-4fe210fd87b0",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Finding Important Words in Text Using TF-IDF",
+   "url": "https://stevenloria.com/tf-idf/",
+   "kind": ""
+  }
+ ],
+ "Shell": [
+  {
+   "lang": "C",
+   "title": "C**: _Tutorial - Write a Shell in C",
+   "url": "https://brennan.io/2015/01/16/write-a-shell-in-c/",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _Let's build a shell!",
+   "url": "https://github.com/kamalmarhubi/shell-workshop",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _Writing a UNIX Shell",
+   "url": "https://indradhanush.github.io/blog/writing-a-unix-shell-part-1/",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _Build Your Own Shell",
+   "url": "https://github.com/tokenrove/build-your-own-shell",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: Write a shell in C",
+   "url": "https://danishpraka.sh/posts/write-a-shell/",
+   "kind": ""
+  },
+  {
+   "lang": "C++",
+   "title": "C++**: _Building a Cross-Platform Shell in C++: What fork() Does That \\_spawnvp() Can’t",
+   "url": "https://medium.com/@wasif.bscs24seecs/building-a-cross-platform-shell-in-c-what-fork-does-that-spawnvp-cant-02913b59d9c7",
+   "kind": ""
+  },
+  {
+   "lang": "Go",
+   "title": "Go**: _Writing a simple shell in Go",
+   "url": "https://sj14.gitlab.io/post/2018-07-01-go-unix-shell/",
+   "kind": ""
+  },
+  {
+   "lang": "Rust",
+   "title": "Rust**: _Build Your Own Shell using Rust",
+   "url": "https://www.joshmcguigan.com/blog/build-your-own-shell-rust/",
+   "kind": ""
+  }
+ ],
+ "Template Engine": [
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _JavaScript template engine in just 20 lines",
+   "url": "http://krasimirtsonev.com/blog/article/Javascript-template-engine-in-just-20-line",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Understanding JavaScript Micro-Templating",
+   "url": "https://medium.com/wdstack/understanding-javascript-micro-templating-f37a37b3b40e",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Approach: Building a toy template engine in Python",
+   "url": "http://alexmic.net/building-a-template-engine/",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _A Template Engine",
+   "url": "http://aosabook.org/en/500L/a-template-engine.html",
+   "kind": ""
+  },
+  {
+   "lang": "Ruby",
+   "title": "Ruby**: _How to write a template engine in less than 30 lines of code",
+   "url": "http://bits.citrusbyte.com/how-to-write-a-template-library/",
+   "kind": ""
+  }
+ ],
+ "Text Editor": [
+  {
+   "lang": "C",
+   "title": "C**: _Build Your Own Text Editor",
+   "url": "https://viewsourcecode.org/snaptoken/kilo/",
+   "kind": ""
+  },
+  {
+   "lang": "C++",
+   "title": "C++**: _Designing a Simple Text Editor",
+   "url": "http://www.fltk.org/doc-1.1/editor.html",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Python Tutorial: Make Your Own Text Editor",
+   "url": "https://www.youtube.com/watch?v=xqDonHEYPgA",
+   "kind": "video"
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Create a Simple Python Text Editor!",
+   "url": "http://www.instructables.com/id/Create-a-Simple-Python-Text-Editor/",
+   "kind": ""
+  },
+  {
+   "lang": "Ruby",
+   "title": "Ruby**: _Build a Collaborative Text Editor Using Rails",
+   "url": "https://blog.aha.io/text-editor/",
+   "kind": ""
+  },
+  {
+   "lang": "Rust",
+   "title": "Rust**: _Hecto: Build your own text editor in Rust",
+   "url": "https://philippflenker.com/hecto/",
+   "kind": ""
+  }
+ ],
+ "Visual Recognition System": [
+  {
+   "lang": "Python",
+   "title": "Python**: _Developing a License Plate Recognition System with Machine Learning in Python",
+   "url": "https://medium.com/devcenter/developing-a-license-plate-recognition-system-with-machine-learning-in-python-787833569ccd",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Building a Facial Recognition Pipeline with Deep Learning in Tensorflow",
+   "url": "https://hackernoon.com/building-a-facial-recognition-pipeline-with-deep-learning-in-tensorflow-66e7645015b8",
+   "kind": ""
+  }
+ ],
+ "Voxel Engine": [
+  {
+   "lang": "C++",
+   "title": "C++**: _Let's Make a Voxel Engine",
+   "url": "https://sites.google.com/site/letsmakeavoxelengine/home",
+   "kind": ""
+  }
+ ],
+ "Web Browser": [
+  {
+   "lang": "Rust",
+   "title": "Rust**: _Let's build a browser engine",
+   "url": "https://limpet.net/mbrubeck/2014/08/08/toy-layout-engine-1.html",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Browser Engineering",
+   "url": "https://browser.engineering",
+   "kind": ""
+  }
+ ],
+ "Web Server": [
+  {
+   "lang": "C#",
+   "title": "C#**: _Writing a Web Server from Scratch",
+   "url": "https://web.archive.org/web/2017/https://www.codeproject.com/Articles/859108/Writing-a-Web-Server-from-Scratch",
+   "kind": ""
+  },
+  {
+   "lang": "Node.js",
+   "title": "Node.js**: _Build Your Own Web Server From Scratch In JavaScript",
+   "url": "https://build-your-own.org/webserver/",
+   "kind": ""
+  },
+  {
+   "lang": "Node.js",
+   "title": "Node.js**: _Let's code a web server from scratch with NodeJS Streams",
+   "url": "https://www.codementor.io/@ziad-saab/let-s-code-a-web-server-from-scratch-with-nodejs-streams-h4uc9utji",
+   "kind": ""
+  },
+  {
+   "lang": "Node.js",
+   "title": "Node.js**: _lets-build-express",
+   "url": "https://github.com/antsmartian/lets-build-express",
+   "kind": ""
+  },
+  {
+   "lang": "PHP",
+   "title": "PHP**: _Writing a webserver in pure PHP",
+   "url": "http://station.clancats.com/writing-a-webserver-in-pure-php/",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _A Simple Web Server",
+   "url": "http://aosabook.org/en/500L/a-simple-web-server.html",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Let’s Build A Web Server.",
+   "url": "https://ruslanspivak.com/lsbaws-part1/",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Web application from scratch",
+   "url": "https://defn.io/2018/02/25/web-app-from-scratch-01/",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Building a basic HTTP Server from scratch in Python",
+   "url": "http://joaoventura.net/blog/2017/python-webserver/",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Implementing a RESTful Web API with Python & Flask",
+   "url": "http://blog.luisrei.com/articles/flaskrest.html",
+   "kind": ""
+  },
+  {
+   "lang": "Ruby",
+   "title": "Ruby**: _Building a simple websockets server from scratch in Ruby",
+   "url": "http://blog.honeybadger.io/building-a-simple-websockets-server-from-scratch-in-ruby/",
+   "kind": ""
+  }
+ ],
+ "Uncategorized": [
+  {
+   "lang": "(any)",
+   "title": "(any)**: _From NAND to Tetris: Building a Modern Computer From First Principles",
+   "url": "http://nand2tetris.org/",
+   "kind": ""
+  },
+  {
+   "lang": "(any)",
+   "title": "(any)**:  build-your-own-x-vibe-coding: BYOX-style tutorials adapted for vibe coding",
+   "url": "https://github.com/inFaaa/build-your-own-x-vibe-coding",
+   "kind": ""
+  },
+  {
+   "lang": "Alloy",
+   "title": "Alloy**: _The Same-Origin Policy",
+   "url": "http://aosabook.org/en/500L/the-same-origin-policy.html",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _How to Write a Video Player in Less Than 1000 Lines",
+   "url": "http://dranger.com/ffmpeg/ffmpeg.html",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _Learn how to write a hash table in C",
+   "url": "https://github.com/jamesroutley/write-a-hash-table",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _The very basics of a terminal emulator",
+   "url": "https://www.uninformativ.de/blog/postings/2018-02-24/0/POSTING-en.html",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _Write a System Call",
+   "url": "https://brennan.io/2016/11/14/kernel-dev-ep3/",
+   "kind": ""
+  },
+  {
+   "lang": "C",
+   "title": "C**: _Sol - An MQTT broker from scratch",
+   "url": "https://codepr.github.io/posts/sol-mqtt-broker",
+   "kind": ""
+  },
+  {
+   "lang": "C++",
+   "title": "C++**: _Build your own VR headset for $200",
+   "url": "https://github.com/relativty/Relativty",
+   "kind": ""
+  },
+  {
+   "lang": "C++",
+   "title": "C++**: _How X Window Managers work and how to write one",
+   "url": "https://jichu4n.com/posts/how-x-window-managers-work-and-how-to-write-one-part-i/",
+   "kind": ""
+  },
+  {
+   "lang": "C++",
+   "title": "C++**: _Writing a Linux Debugger",
+   "url": "https://blog.tartanllama.xyz/writing-a-linux-debugger-setup/",
+   "kind": ""
+  },
+  {
+   "lang": "C++",
+   "title": "C++**: _How a 64k intro is made",
+   "url": "http://www.lofibucket.com/articles/64k_intro.html",
+   "kind": ""
+  },
+  {
+   "lang": "C++",
+   "title": "C++**: _Make your own Game Engine",
+   "url": "https://www.youtube.com/playlist?list=PLlrATfBNZ98dC-V-N3m0Go4deliWHPFwT",
+   "kind": ""
+  },
+  {
+   "lang": "C#",
+   "title": "C#**: _C# Networking: Create a TCP chater server, TCP games, UDP Pong and more",
+   "url": "https://16bpp.net/tutorials/csharp-networking",
+   "kind": ""
+  },
+  {
+   "lang": "C#",
+   "title": "C#**: _Loading and rendering 3D skeletal animations from scratch in C# and GLSL",
+   "url": "https://www.seanjoflynn.com/research/skeletal-animation.html",
+   "kind": ""
+  },
+  {
+   "lang": "Clojure",
+   "title": "Clojure**: _Building a spell-checker",
+   "url": "https://bernhardwenzel.com/articles/clojure-spellchecker/",
+   "kind": ""
+  },
+  {
+   "lang": "Go",
+   "title": "Go**: _Build A Simple Terminal Emulator In 100 Lines of Golang",
+   "url": "https://ishuah.com/2021/03/10/build-a-terminal-emulator-in-100-lines-of-go/",
+   "kind": ""
+  },
+  {
+   "lang": "Go",
+   "title": "Go**: _Let's Create a Simple Load Balancer",
+   "url": "https://kasvith.me/posts/lets-create-a-simple-lb-go/",
+   "kind": ""
+  },
+  {
+   "lang": "Go",
+   "title": "Go**: _Video Encoding from Scratch",
+   "url": "https://github.com/kevmo314/codec-from-scratch",
+   "kind": ""
+  },
+  {
+   "lang": "Go",
+   "title": "Go**: _Building an HTTP Server From Scratch using TCP",
+   "url": "https://medium.com/@devdhanadiya07/building-http-from-scratch-using-tcp-f21fbe46fd5b",
+   "kind": ""
+  },
+  {
+   "lang": "Java",
+   "title": "Java**: _How to Build an Android Reddit App",
+   "url": "https://www.youtube.com/playlist?list=PLgCYzUzKIBE9HUJU-upNvl3TRVAo9W47y",
+   "kind": "video"
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Build Your Own Module Bundler - Minipack",
+   "url": "https://github.com/ronami/minipack",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Learn JavaScript Promises by Building a Promise from Scratch",
+   "url": "https://levelup.gitconnected.com/understand-javascript-promises-by-building-a-promise-from-scratch-84c0fd855720",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Implementing promises from scratch (TDD way)",
+   "url": "https://www.mauriciopoppe.com/notes/computer-science/computation/promises/",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Implement your own — call(), apply() and bind() method in JavaScript",
+   "url": "https://blog.usejournal.com/implement-your-own-call-apply-and-bind-method-in-javascript-42cc85dba1b",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _JavaScript Algorithms and Data Structures",
+   "url": "https://github.com/trekhleb/javascript-algorithms",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Build a ride hailing app with React Native",
+   "url": "https://pusher.com/tutorials/ride-hailing-react-native",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Build Your Own AdBlocker in (Literally) 10 Minutes",
+   "url": "https://levelup.gitconnected.com/building-your-own-adblocker-in-literally-10-minutes-1eec093b04cd",
+   "kind": ""
+  },
+  {
+   "lang": "JavaScript",
+   "title": "JavaScript**: _Creating a WebSocket server using only the RFC doc (Part 1): Handshakes",
+   "url": "https://medium.com/@ahanshankar/creating-a-websocket-server-using-only-the-rfc-doc-part-1-handshakes-6cbbe16552e5",
+   "kind": ""
+  },
+  {
+   "lang": "Kotlin",
+   "title": "Kotlin**: _Build Your Own Cache",
+   "url": "https://github.com/kezhenxu94/cache-lite",
+   "kind": ""
+  },
+  {
+   "lang": "Lua",
+   "title": "Lua**: _Building a CDN from Scratch to Learn about CDN",
+   "url": "https://github.com/leandromoreira/cdn-up-and-running",
+   "kind": ""
+  },
+  {
+   "lang": "Nim",
+   "title": "Nim**: _Writing a Redis Protocol Parser",
+   "url": "https://xmonader.github.io/nimdays/day12_resp.html",
+   "kind": ""
+  },
+  {
+   "lang": "Nim",
+   "title": "Nim**: _Writing a Build system",
+   "url": "https://xmonader.github.io/nimdays/day11_buildsystem.html",
+   "kind": ""
+  },
+  {
+   "lang": "Nim",
+   "title": "Nim**: _Writing a MiniTest Framework",
+   "url": "https://xmonader.github.io/nimdays/day08_minitest.html",
+   "kind": ""
+  },
+  {
+   "lang": "Nim",
+   "title": "Nim**: _Writing a DMIDecode Parser",
+   "url": "https://xmonader.github.io/nimdays/day01_dmidecode.html",
+   "kind": ""
+  },
+  {
+   "lang": "Nim",
+   "title": "Nim**: _Writing a INI Parser",
+   "url": "https://xmonader.github.io/nimdays/day05_iniparser.html",
+   "kind": ""
+  },
+  {
+   "lang": "Nim",
+   "title": "Nim**: _Writing a Link Checker",
+   "url": "https://xmonader.github.io/nimdays/day04_asynclinkschecker.html",
+   "kind": ""
+  },
+  {
+   "lang": "Nim",
+   "title": "Nim**: _Writing a URL Shortening Service",
+   "url": "https://xmonader.github.io/nimdays/day07_shorturl.html",
+   "kind": ""
+  },
+  {
+   "lang": "Node.js",
+   "title": "Node.js**: _Build a static site generator in 40 lines with Node.js",
+   "url": "https://www.webdevdrops.com/en/build-static-site-generator-nodejs-8969ebe34b22/",
+   "kind": ""
+  },
+  {
+   "lang": "Node.js",
+   "title": "Node.js**: _Building A Simple Single Sign On(SSO) Server And Solution From Scratch In Node.js.",
+   "url": "https://codeburst.io/building-a-simple-single-sign-on-sso-server-and-solution-from-scratch-in-node-js-ea6ee5fdf340",
+   "kind": ""
+  },
+  {
+   "lang": "Node.js",
+   "title": "Node.js**: _How to create a real-world Node CLI app with Node",
+   "url": "https://medium.freecodecamp.org/how-to-create-a-real-world-node-cli-app-with-node-391b727bbed3",
+   "kind": ""
+  },
+  {
+   "lang": "Node.js",
+   "title": "Node.js**: _Build a DNS Server in Node.js",
+   "url": "https://engineerhead.github.io/dns-server/",
+   "kind": ""
+  },
+  {
+   "lang": "Node.js",
+   "title": "Node.js**: _Build a Synchronization Engine with Node.js and Y.js",
+   "url": "https://greenvitriol.com/posts/sync-engine-for-everyone",
+   "kind": ""
+  },
+  {
+   "lang": "PHP",
+   "title": "PHP**: _Write your own MVC from scratch in PHP",
+   "url": "https://chaitya62.github.io/2018/04/29/Writing-your-own-MVC-from-Scratch-in-PHP.html",
+   "kind": ""
+  },
+  {
+   "lang": "PHP",
+   "title": "PHP**: _Make your own blog",
+   "url": "https://web.archive.org/web/20260829062331/https://ilovephp.jondh.me.uk/en/tutorial/make-your-own-blog",
+   "kind": ""
+  },
+  {
+   "lang": "PHP",
+   "title": "PHP**: _Modern PHP Without a Framework",
+   "url": "https://kevinsmith.io/modern-php-without-a-framework",
+   "kind": ""
+  },
+  {
+   "lang": "PHP",
+   "title": "PHP**: _Code a Web Search Engine in PHP",
+   "url": "https://boyter.org/2013/01/code-for-a-search-engine-in-php-part-1/",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Build a Deep Learning Library",
+   "url": "https://www.youtube.com/watch?v=o64FV-ez6Gw",
+   "kind": "video"
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _How to Build a Kick-Ass Mobile Document Scanner in Just 5 Minutes",
+   "url": "https://www.pyimagesearch.com/2014/09/01/build-kick-ass-mobile-document-scanner-just-5-minutes/",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Continuous Integration System",
+   "url": "http://aosabook.org/en/500L/a-continuous-integration-system.html",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Recommender Systems in Python: Beginner Tutorial",
+   "url": "https://www.datacamp.com/community/tutorials/recommender-systems-python",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Write SMS-spam detector with Scikit-learn",
+   "url": "https://medium.com/@kopilov.vlad/detect-sms-spam-in-kaggle-with-scikit-learn-5f6afa7a3ca2",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _A Simple Content-Based Recommendation Engine in Python",
+   "url": "http://blog.untrod.com/2016/06/simple-similar-products-recommendation-engine-in-python.html",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Stock Market Predictions with LSTM in Python",
+   "url": "https://www.datacamp.com/community/tutorials/lstm-python-stock-market",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Building a simple Generative Adversarial Network (GAN) using Tensorflow",
+   "url": "https://blog.paperspace.com/implementing-gans-in-tensorflow/",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Learn ML Algorithms by coding: Decision Trees",
+   "url": "https://lethalbrains.com/learn-ml-algorithms-by-coding-decision-trees-439ac503c9a4",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _JSON Decoding Algorithm",
+   "url": "https://github.com/cheery/json-algorithm",
+   "kind": ""
+  },
+  {
+   "lang": "Python",
+   "title": "Python**: _Build your own Git plugin with python",
+   "url": "https://joshburns-xyz.vercel.app/posts/build-your-own-git-plugin",
+   "kind": ""
+  },
+  {
+   "lang": "Ruby",
+   "title": "Ruby**: _A Pedometer in the Real World",
+   "url": "http://aosabook.org/en/500L/a-pedometer-in-the-real-world.html",
+   "kind": ""
+  },
+  {
+   "lang": "Ruby",
+   "title": "Ruby**: _Creating a Linux Desktop application with Ruby",
+   "url": "https://iridakos.com/tutorials/2018/01/25/creating-a-gtk-todo-application-with-ruby",
+   "kind": ""
+  },
+  {
+   "lang": "Rust",
+   "title": "Rust**: _Building a DNS server in Rust",
+   "url": "https://github.com/EmilHernvall/dnsguide/blob/master/README.md",
+   "kind": ""
+  },
+  {
+   "lang": "Rust",
+   "title": "Rust**: _Writing Scalable Chat Service from Scratch",
+   "url": "https://nbaksalyar.github.io/2015/07/10/writing-chat-in-rust.html",
+   "kind": ""
+  },
+  {
+   "lang": "Rust",
+   "title": "Rust**: _WebGL + Rust: Basic Water Tutorial",
+   "url": "https://www.chinedufn.com/3d-webgl-basic-water-tutorial/",
+   "kind": ""
+  },
+  {
+   "lang": "TypeScript",
+   "title": "TypeScript**: _Tiny Package Manager: Learn how npm or Yarn works",
+   "url": "https://github.com/g-plane/tiny-package-manager",
+   "kind": ""
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "SuperSkills",
+  "description": "Engineering skills distilled from the build-your-own-x tutorials, with a router that picks the right ones.",
+  "owner": { "name": "terare42" },
+  "plugins": [
+    {
+      "name": "SuperSkill",
+      "source": "./plugins/SuperSkill",
+      "description": "One skill per build-your-own-x section, plus Router and Craft."
+    }
+  ]
+}

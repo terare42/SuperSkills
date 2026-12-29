@@ -1,0 +1,8 @@
+{
+  "name": "SuperSkill",
+  "version": "1.0.0",
+  "description": "How systems really work, turned into build orders, traps and checks: one skill per build-your-own-x section, plus Router and Craft.",
+  "author": { "name": "terare42", "url": "https://github.com/terare42" },
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["engineering", "from-scratch", "router", "build-your-own-x"]
+}
