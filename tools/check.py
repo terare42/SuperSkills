@@ -32,9 +32,24 @@ for n in names:
         if ref not in names: bad.append(f"{n}: unknown skill {ref}")
 r = (ROOT / "Router" / "SKILL.md").read_text(encoding="utf-8")
 table = r.split("## 3. Match")[1].split("## 4.")[0]
-routed = {x.strip() for x in re.findall(r"\|\s*([\w-]+)\s*\|\s*$", table, re.M)} - {"Skill", "---"}
-for n in set(names) - routed - {"Router"}: bad.append(f"Router: {n} is not in the table")
-for n in routed - set(names): bad.append(f"Router: {n} does not exist")
+rows = [[c.strip() for c in l.strip("|").split("|")] for l in table.splitlines() if l.startswith("|")]
+rows = [c for c in rows if c[0] not in ("Skill", "---")]
+routed = [c[0] for c in rows]
+for n in set(names) - set(routed) - {"Router"}: bad.append(f"Router: {n} is not in the map")
+for n in set(routed) - set(names): bad.append(f"Router: {n} does not exist")
+for n in set(routed):
+    if routed.count(n) > 1: bad.append(f"Router: {n} is listed twice")
+for c in rows:
+    if len(c) != 4 or not all(c): bad.append(f"Router: {c[0]} needs four filled columns"); continue
+    # Skill names are capitalised and hyphenated, or stand before " if" / after "rather: ".
+    for ref in re.findall(r":\s*([A-Z0-9][\w-]+)", c[2]) + re.findall(r"(?:^|; | or )([A-Z0-9][\w-]+)(?= if| or )", c[3]):
+        if ref not in names: bad.append(f"Router: {c[0]} names unknown skill {ref}")
+        if ref == c[0]: bad.append(f"Router: {c[0]} names itself")
+projects = r.split("| Project | Open |")[1].split("## 5.")[0]
+for l in projects.splitlines()[2:]:
+    if l.startswith("|"):
+        used = [n for n in names if re.search(rf"(?<![\w-]){re.escape(n)}(?![\w-])", l.split("|")[2])]
+        if not 1 <= len(used) <= 3: bad.append(f"Router: project row opens {len(used)} skills: {l}")
 print(f"{len(names)} skills, {total} listing chars, {len(bad)} problems")
 print("\n".join(bad))
 sys.exit(bool(bad))

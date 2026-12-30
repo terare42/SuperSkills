@@ -1,4 +1,4 @@
-Router | Reads your request, finds its hard part and opens the one to three skills that fit. | İsteğini okur, zor kısmını bulur ve ona uyan bir ile üç arası skill'i açar.
+Router | Reads your request, finds its hard part and opens the one to three skills that fit. It knows which skills belong together, and when. | İsteğini okur, zor kısmını bulur ve ona uyan bir ile üç arası skill'i açar. Hangisinin hangisiyle, ne zaman açılacağını bilir.
 Craft | The general method: start with a tiny working version, prove each step, find the real cause of a bug. For work no other skill covers. | Genel yöntem: önce çalışan küçücük bir sürüm, her adımda kanıt, hatada gerçek neden. Başka skill'in kapsamadığı işler için.
 Database | Storage engines, B-trees, logs, indexes and transactions. Explains slow queries, lost writes and corrupted files. | Depolama motoru, B-ağacı, günlük, indeks ve işlemler. Yavaş sorguyu, kaybolan yazmayı ve bozulan dosyayı açıklar.
 Search-Engine | Full-text search: splitting text into words, building the index, ranking results, tolerating typos. | Tam metin arama: metni kelimelere ayırma, indeks kurma, sonuçları sıralama, yazım hatasını hoş görme.

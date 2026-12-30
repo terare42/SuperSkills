@@ -29,7 +29,7 @@ It is the only part Claude sees before choosing, and it shares a small budget wi
 ## Adding a skill
 
 1. Collect real failures in the domain first. Without them, there is nothing to write.
-2. Write the skill, then add its row to step 3 of the Router. The checker fails without it.
+2. Write the skill, then add its row to step 3 of the Router: when it opens, what to take instead, and which skill opens with it under which condition. The checker fails without all four columns.
 3. Test routing with a fresh agent: prompts that should load it, and near misses that should not.
 4. Compare one task with and without the skill. If the results match, cut or drop it.
 5. Raise `version` in `plugins/SuperSkill/.claude-plugin/plugin.json`.

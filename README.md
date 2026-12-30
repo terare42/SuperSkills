@@ -1,16 +1,37 @@
-# SuperSkills
+<div align="center">
 
-38 skills for Claude Code, distilled from the 383 tutorials listed in [build-your-own-x](https://github.com/codecrafters-io/build-your-own-x). Each skill holds what a competent programmer still gets wrong in that domain: the core model, a build order where every step has a proof, a table of traps by symptom, invariants, and a finishing checklist.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/media/logo-dark.svg">
+  <img src="docs/media/logo-light.svg" alt="SuperSkills" height="96">
+</picture>
 
-**[Project page](https://terare42.github.io/SuperSkills/)** · **[Türkçe sayfa](https://terare42.github.io/SuperSkills/tr/)** · [Türkçe özet](#türkçe)
+**38 skills that teach Claude Code how real software works inside, and one Router that opens the right ones.**
+
+[![Release](https://img.shields.io/github/v/release/terare42/SuperSkills?style=flat-square&color=1c3fc4)](https://github.com/terare42/SuperSkills/releases)
+![Skills: 38](https://img.shields.io/badge/skills-38-1c3fc4?style=flat-square)
+[![Licence: all rights reserved](https://img.shields.io/badge/licence-all_rights_reserved-0a0d17?style=flat-square)](LICENSE)
+
+**[Project page](https://terare42.github.io/SuperSkills/)** · **[Türkçe sayfa](https://terare42.github.io/SuperSkills/tr/)** · [Install](#install) · [All skills](#use) · [What's new](CHANGELOG.md) · [Türkçe özet](#türkçe)
+
+</div>
+
+Distilled from the 383 tutorials listed in [build-your-own-x](https://github.com/codecrafters-io/build-your-own-x). Each skill holds what a competent programmer still gets wrong in that domain: the core model, a build order where every step has a proof, a table of traps by symptom, invariants, and a finishing checklist.
 
 | English promo (54 s) | Türkçe tanıtım (51 sn) |
 |---|---|
 | [![Watch the English promo](docs/media/poster-en.jpg)](https://terare42.github.io/SuperSkills/#video) | [![Türkçe tanıtımı izle](docs/media/poster-tr.jpg)](https://terare42.github.io/SuperSkills/tr/#video) |
 
+## What's new in 2.0
+
+- **The Router names every skill**: what each is for, which one to take instead, and which one to open with it and when.
+- **Eleven whole projects** have their skills listed, from a Redis clone to a container runtime.
+- **The checker enforces that map**, so no skill can go missing from it.
+
+On 40 test requests the right skills were opened for 40, up from 39; a smaller model stayed at 39. [Release notes](CHANGELOG.md)
+
 ## Install
 
-All rights are reserved. Installing or using the plugin needs written permission first: ask by [opening an issue](https://github.com/terare42/SuperSkills/issues). With permission:
+All rights are reserved. Installing or using the plugin needs written permission first: ask by [opening an issue](https://github.com/terare42/SuperSkills/issues/new?template=permission.yml). With permission:
 
 ```
 claude plugin marketplace add terare42/SuperSkills
@@ -21,7 +42,14 @@ Start a new session, or run `/reload-plugins`. The skills appear as `SuperSkill:
 
 ## Use
 
-Describe the task as usual. `SuperSkill:Router` finds the hard part of the request, loads one to three skills and leaves the rest out. To force one, name it: `/SuperSkill:Database`.
+Describe the task as usual. `SuperSkill:Router` finds the hard part of the request, opens the skill for it, and adds a second or third only when its condition holds. To force one, name it: `/SuperSkill:Database`.
+
+| You ask for | Router opens |
+|---|---|
+| "The bot replies twice" | Bot |
+| "A Telegram bot that answers from my documents" | Bot, AI-Model |
+| "A key-value store replicated over three machines" | Distributed-Systems, Database |
+| "Write a Minecraft-like game" | Voxel-Engine, 3D-Renderer, Game |
 
 <!-- skills:en -->
 
@@ -29,7 +57,7 @@ Describe the task as usual. `SuperSkill:Router` finds the hard part of the reque
 
 | Skill | What it helps with |
 |---|---|
-| [Router](plugins/SuperSkill/skills/Router/SKILL.md) | Reads your request, finds its hard part and opens the one to three skills that fit. |
+| [Router](plugins/SuperSkill/skills/Router/SKILL.md) | Reads your request, finds its hard part and opens the one to three skills that fit. It knows which skills belong together, and when. |
 | [Craft](plugins/SuperSkill/skills/Craft/SKILL.md) | The general method: start with a tiny working version, prove each step, find the real cause of a bug. For work no other skill covers. |
 
 **Data and state**
@@ -114,7 +142,8 @@ All 383 links are filed, but the tutorials behind them were sampled, not all rea
 ## Maintain
 
 - [docs/AUTHORING.md](docs/AUTHORING.md): the rules every skill follows
-- `python tools/check.py`: checks those rules and that the Router lists every skill
+- `python tools/check.py`: checks those rules and that the Router lists every skill with its companions
+- `python tools/logo.py`: redraws the logo files in `docs/media/`
 - `python tools/links.py tools/data/links.json tools/data/status.json`: regenerates the tutorial lists
 - `python tools/page.py`: regenerates the project page in `docs/` and the skill lists in this file, from `tools/data/descriptions.txt`
 - `claude plugin validate .`: checks the manifests
@@ -129,6 +158,8 @@ Voice in the videos: ElevenLabs ([elevenlabs.io](https://elevenlabs.io)).
 
 SuperSkills, Claude Code için 38 skill'dir. [build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) listesindeki 383 eğitimden damıtıldı. Her skill kendi alanında temel modeli, her adımı kanıtlı bir yapım sırasını, belirtiye göre tuzak tablosunu, değişmezleri ve bitiş listesini verir. `SuperSkill:Router` isteğin zor kısmını bulur ve yalnızca gereken bir ila üç skill'i yükler.
 
+2.0'da Router her skill'i, hangisinin hangisiyle ne zaman açılacağıyla birlikte yazıyor: [güncelleme notları](CHANGELOG.md#türkçe).
+
 Tanıtım videosu ve bütün skill'ler: [Türkçe sayfa](https://terare42.github.io/SuperSkills/tr/).
 
 ### Skill'ler
@@ -139,7 +170,7 @@ Tanıtım videosu ve bütün skill'ler: [Türkçe sayfa](https://terare42.github
 
 | Skill | Ne işe yarar |
 |---|---|
-| [Router](plugins/SuperSkill/skills/Router/SKILL.md) | İsteğini okur, zor kısmını bulur ve ona uyan bir ile üç arası skill'i açar. |
+| [Router](plugins/SuperSkill/skills/Router/SKILL.md) | İsteğini okur, zor kısmını bulur ve ona uyan bir ile üç arası skill'i açar. Hangisinin hangisiyle, ne zaman açılacağını bilir. |
 | [Craft](plugins/SuperSkill/skills/Craft/SKILL.md) | Genel yöntem: önce çalışan küçücük bir sürüm, her adımda kanıt, hatada gerçek neden. Başka skill'in kapsamadığı işler için. |
 
 **Veri ve durum**
