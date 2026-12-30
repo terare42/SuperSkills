@@ -1,4 +1,6 @@
-"""Build docs/index.html (English) and docs/tr/index.html (Turkish)."""
+"""Build docs/index.html (English) and docs/tr/index.html (Turkish),
+and the skill lists in README.md. Descriptions: tools/data/descriptions.txt."""
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -15,6 +17,12 @@ GROUPS = [
     ("Graphics and simulation", "Grafik ve simülasyon", "3D-Renderer Game Physics-Engine Voxel-Engine Augmented-Reality"),
     ("Machine learning", "Makine öğrenmesi", "AI-Model Neural-Network Visual-Recognition Applied-ML"),
 ]
+
+ABOUT = {}
+for line in (ROOT / "tools/data/descriptions.txt").read_text(encoding="utf-8").splitlines():
+    name, en, tr = line.split(" | ")
+    assert name not in ABOUT, name
+    ABOUT[name] = {"en": en, "tr": tr}
 
 EN = dict(
     lang="en", up="", other="tr/", other_name="Türkçe", other_lang="tr",
@@ -100,8 +108,9 @@ dt{font-weight:600;color:var(--sun);font-size:1.25rem}dd{margin:0;color:#b9c3e6}
 .groups{margin-top:2.5rem;border-top:1px solid var(--line)}
 .groups>div{display:grid;grid-template-columns:14rem 1fr;gap:.75rem 2rem;padding:1.1rem 0;border-bottom:1px solid var(--line)}
 h3{margin:0;font-size:1.125rem;font-weight:600;line-height:2rem}
-ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
-li a{display:block;padding:.25rem .75rem;background:var(--deep);border:1px solid var(--line);border-radius:3px;text-decoration:none;font-size:1rem}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+li{display:grid;grid-template-columns:13rem 1fr;gap:.25rem 1.5rem;align-items:start}li p{margin:0;color:var(--soft);line-height:1.5;padding-top:.2rem}
+li a{justify-self:start;padding:.25rem .75rem;background:var(--deep);border:1px solid var(--line);border-radius:3px;text-decoration:none;font-size:1rem}
 li a:hover{background:var(--sun);color:var(--ink);border-color:var(--sun)}
 .cmd{display:flex;align-items:start;gap:1rem;background:#05070e;border:1px solid #2b3556;border-radius:6px;padding:1rem 1.25rem;margin:1.5rem 0 0}
 pre{margin:0;flex:1;overflow-x:auto;font:400 1rem/1.8 "Cascadia Mono",Consolas,ui-monospace,monospace}
@@ -109,7 +118,7 @@ button{font:inherit;font-size:1rem;background:none;color:var(--pale);border:1px 
 .two{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;margin-top:4rem}.two h2{font-size:1.5rem}.two p{color:#c6cfee}
 footer{background:var(--ink);border-top:1px solid #2b3556;padding:1.75rem 0;font-size:1rem;color:#b9c3e6}footer p{margin:0;max-width:none}
 @media(max-width:760px){.top{grid-template-columns:1fr;padding:1.5rem 0 2rem}.top .mark{grid-row:1;width:130px}section{padding:3.5rem 0}
-dl div,.groups>div,.two{grid-template-columns:1fr}.cmd{flex-direction:column}pre{width:100%}header.w{gap:1rem}}
+dl div,.groups>div,li,.two{grid-template-columns:1fr}.cmd{flex-direction:column}pre{width:100%}header.w{gap:1rem}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
 """
 
@@ -119,7 +128,7 @@ def page(t):
     parts = "".join(f"<div><dt>{a}</dt><dd>{b}</dd><dd>{c}</dd></div>" for a, b, c in t["parts"])
     groups = ""
     for en, tr, names in GROUPS:
-        li = "".join(f'<li><a href="{REPO}/blob/main/plugins/SuperSkill/skills/{n}/SKILL.md">{n}</a></li>' for n in names.split())
+        li = "".join(f'<li><a href="{REPO}/blob/main/plugins/SuperSkill/skills/{n}/SKILL.md">{n}</a><p>{ABOUT[n][t["lang"]]}</p></li>' for n in names.split())
         groups += f"<div><h3>{tr if t['lang'] == 'tr' else en}</h3><ul>{li}</ul></div>"
     return f"""<!doctype html>
 <html lang="{t['lang']}">
@@ -162,7 +171,16 @@ claude plugin install SuperSkill@SuperSkills</pre><button type="button" id="b">{
 
 skills = {p.name for p in (ROOT / "plugins/SuperSkill/skills").iterdir() if p.is_dir()}
 listed = [n for g in GROUPS for n in g[2].split()]
-assert skills == set(listed) and len(listed) == len(skills), skills ^ set(listed)
+assert skills == set(listed) == set(ABOUT) and len(listed) == len(skills), skills ^ set(listed)
+readme = (ROOT / "README.md").read_text(encoding="utf-8")
+for lang, head in (("en", "| Skill | What it helps with |"), ("tr", "| Skill | Ne işe yarar |")):
+    out = ""
+    for en, tr, names in GROUPS:
+        rows = "".join(f"| [{n}](plugins/SuperSkill/skills/{n}/SKILL.md) | {ABOUT[n][lang]} |\n" for n in names.split())
+        out += f"\n**{tr if lang == 'tr' else en}**\n\n{head}\n|---|---|\n{rows}"
+    readme, hits = re.subn(f"(<!-- skills:{lang} -->\n).*?(\n<!-- /skills:{lang} -->)", lambda m: m[1] + out + m[2], readme, flags=re.S)
+    assert hits == 1, lang
+(ROOT / "README.md").write_text(readme, encoding="utf-8", newline="\n")
 docs = ROOT / "docs"
 (docs / "tr").mkdir(exist_ok=True)
 (docs / "index.html").write_text(page(EN), encoding="utf-8", newline="\n")
