@@ -7,7 +7,7 @@
 
 **38 skills that teach Claude Code how real software works inside, and one Router that opens the right ones.**
 
-[![Release](https://img.shields.io/github/v/release/terare42/SuperSkills?style=flat-square&color=1c3fc4)](https://github.com/terare42/SuperSkills/releases)
+[![Release](https://img.shields.io/github/v/release/terare42/SuperSkills?label=release&style=flat-square&color=1c3fc4)](https://github.com/terare42/SuperSkills/releases)
 ![Skills: 38](https://img.shields.io/badge/skills-38-1c3fc4?style=flat-square)
 [![Licence: all rights reserved](https://img.shields.io/badge/licence-all_rights_reserved-0a0d17?style=flat-square)](LICENSE)
 
