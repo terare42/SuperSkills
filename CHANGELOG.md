@@ -1,5 +1,9 @@
 # Release notes
 
+## 2.0.1 (2027-01-02)
+
+- The licence is now MIT. Using the plugin no longer needs permission, and the permission form is gone.
+
 ## 2.0.0 (2026-12-30)
 
 **Router, rewritten**

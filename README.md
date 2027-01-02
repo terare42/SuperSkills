@@ -9,7 +9,7 @@
 
 [![Release](https://img.shields.io/github/v/release/terare42/SuperSkills?label=release&style=flat-square&color=1c3fc4)](https://github.com/terare42/SuperSkills/releases)
 ![Skills: 38](https://img.shields.io/badge/skills-38-1c3fc4?style=flat-square)
-[![Licence: all rights reserved](https://img.shields.io/badge/licence-all_rights_reserved-0a0d17?style=flat-square)](LICENSE)
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-0a0d17?style=flat-square)](LICENSE)
 
 **[Project page](https://terare42.github.io/SuperSkills/)** · **[Türkçe sayfa](https://terare42.github.io/SuperSkills/tr/)** · [Install](#install) · [All skills](#use) · [What's new](CHANGELOG.md) · [Türkçe özet](#türkçe)
 
@@ -31,7 +31,7 @@ On 40 test requests the right skills were opened for 40, up from 39; a smaller m
 
 ## Install
 
-All rights are reserved. Installing or using the plugin needs written permission first: ask by [opening an issue](https://github.com/terare42/SuperSkills/issues/new?template=permission.yml). With permission:
+Run these two commands:
 
 ```
 claude plugin marketplace add terare42/SuperSkills
@@ -150,7 +150,7 @@ All 383 links are filed, but the tutorials behind them were sampled, not all rea
 
 ## Licence
 
-Proprietary, all rights reserved. You may read this repository on GitHub. Using, copying, changing, distributing it or training AI on it needs written permission; see [LICENSE](LICENSE). The source list, build-your-own-x, is CC0, and the linked tutorials belong to their authors.
+[MIT](LICENSE): use, copy, change and share it, also commercially, as long as the copyright and licence notice stays with it. The source list, build-your-own-x, is CC0, and the linked tutorials belong to their authors.
 
 Voice in the videos: ElevenLabs ([elevenlabs.io](https://elevenlabs.io)).
 
@@ -248,4 +248,4 @@ Tanıtım videosu ve bütün skill'ler: [Türkçe sayfa](https://terare42.github
 
 Eğitimlerin hepsi baştan sona okunmadı, örneklendi; içlerindeki kodlar çalıştırılmadı.
 
-**Lisans:** Tüm hakları saklıdır. Depoyu GitHub'da okuyabilirsin; kurmak, kullanmak, kopyalamak, değiştirmek, dağıtmak ya da yapay zekâ eğitiminde kullanmak için önce yazılı izin gerekir. İzin için [issue aç](https://github.com/terare42/SuperSkills/issues).
+**Lisans:** [MIT](LICENSE). Ticari kullanım dahil kullanabilir, kopyalayabilir, değiştirebilir ve paylaşabilirsin; telif ve lisans metni yanında kalsın yeter.

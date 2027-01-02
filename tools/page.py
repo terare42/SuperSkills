@@ -47,9 +47,9 @@ EN = dict(
           "A check refuses the repository if a skill is missing from that map.",
           "Measured on 40 requests: the right skills were opened for 40, up from 39. A smaller model stayed at 39. The gain is small; the old Router was already good at this."],
     s_h="All 38 skills", s_p="Each name opens the skill on GitHub.",
-    i_h="Install", i_p="Using SuperSkills needs written permission. Ask by <a href='%s/issues/new?template=permission.yml'>opening an issue</a>. With permission, run these two commands and start a new session." % REPO,
+    i_h="Install", i_p="Run these two commands and start a new session.",
     l_h="Limits", l_p="The source list has 383 tutorials. All of them are filed under a skill, but they were sampled, not all read, and their code was not run. In our small tests the strongest model scored the same with and without the skills.",
-    c_h="Licence", c_p="All rights reserved. You may view this work; copying, using or changing it needs written permission. <a href='%s/blob/main/LICENSE'>Read the licence</a>." % REPO,
+    c_h="Licence", c_p="MIT. Use, copy, change and share it, also commercially, as long as the licence notice stays with it. <a href='%s/blob/main/LICENSE'>Read the licence</a>." % REPO,
     foot="Source list: <a href='https://github.com/codecrafters-io/build-your-own-x'>build-your-own-x</a>. The tutorials belong to their authors. Voice: <a href='https://elevenlabs.io'>ElevenLabs</a>.",
     gh="View on GitHub", copy="Copy", copied="Copied", skip="Skip to content")
 
@@ -76,9 +76,9 @@ TR = dict(
           "Bir skill bu haritada eksikse denetim depoyu geçirmiyor.",
           "40 istekle denendi: doğru skill'ler 40 istekte açıldı, önceki sürümde 39'du. Daha küçük modelde sayı 39'da kaldı. Fark küçük; eski Router bu işte zaten iyiydi."],
     s_h="38 skill'in tamamı", s_p="Her ad, skill'i GitHub'da açar.",
-    i_h="Kurulum", i_p="SuperSkills'i kullanmak yazılı izne bağlıdır. İzin için <a href='%s/issues/new?template=permission.yml'>bir issue aç</a>. İznin varsa bu iki komutu çalıştırıp yeni bir oturum başlat." % REPO,
+    i_h="Kurulum", i_p="Bu iki komutu çalıştırıp yeni bir oturum başlat.",
     l_h="Sınırları", l_p="Kaynak listede 383 ders var. Hepsi bir skill'in altına yerleştirildi, ama dersler örneklenerek okundu, tamamı okunmadı ve kodları çalıştırılmadı. Küçük denemelerimizde en güçlü model, skill'lerle ve skill'ler olmadan aynı puanı aldı.",
-    c_h="Lisans", c_p="Bütün hakları saklıdır. Bu çalışmaya bakabilirsin; kopyalamak, kullanmak ya da değiştirmek yazılı izne bağlıdır. <a href='%s/blob/main/LICENSE'>Lisansı oku</a>." % REPO,
+    c_h="Lisans", c_p="MIT. Ticari kullanım dahil kullanabilir, kopyalayabilir, değiştirebilir ve paylaşabilirsin; lisans metni yanında kalsın yeter. <a href='%s/blob/main/LICENSE'>Lisansı oku</a>." % REPO,
     foot="Kaynak liste: <a href='https://github.com/codecrafters-io/build-your-own-x'>build-your-own-x</a>. Dersler yazarlarına aittir. Ses: <a href='https://elevenlabs.io'>ElevenLabs</a>.",
     gh="GitHub'da gör", copy="Kopyala", copied="Kopyalandı", skip="İçeriğe geç")
 
